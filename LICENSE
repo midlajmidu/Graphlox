@@ -1,0 +1,15 @@
+# License Decision Placeholder
+
+**Status:** Pending Upstream Dependency & Code Reuse Decisions
+
+GraphLox has not yet selected an outbound open-source or academic license.
+
+## Rationale
+
+We are currently evaluating **Graphify** (https://github.com/Graphify-Labs/graphify) as a potential upstream software foundation. The final outbound license for GraphLox will be selected after:
+
+1. Determining whether Graphify source code will be reused, extended, or referenced solely as an external dependency/baseline.
+2. Reviewing the licensing terms of Graphify and any other upstream libraries.
+3. Ensuring full compliance with all upstream license and `NOTICE` preservation requirements.
+
+Until a license is formally adopted and recorded in this file, all rights are reserved by the project authors, and no external distribution or reuse terms are granted.
