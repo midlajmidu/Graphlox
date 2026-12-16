@@ -1,15 +1,21 @@
 # 09 — Related Work Comparison
 
-> **Verification Notice:** Capabilities for the seven papers and Graphify are **preliminary** and must be verified against primary sources and official repositories.
+> **Phase 0.5.1 Update (2026-12-14):** Updated with verified primary-source findings for all 7 core papers + 6 overlapping 2024–2026 systems (`12_research_gap_validation.md`, `15_adco_v1_1_specification.md`, `16_adco_v1_1_final_consistency_audit.md`) and Graphify source-audit findings (`11_graphify_architecture_audit.md`).
 
-| System / Paper | Primary Focus | Graph / Retrieval Representation | Token-Budget Optimization | Agent-Agnostic Interface | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **RepoGraph** | *Pending verification* | *Pending verification* | *Pending verification* | *Pending verification* | Literature review |
-| **REPOFORMER** | *Pending verification* | *Pending verification* | *Pending verification* | *Pending verification* | Literature review |
-| **CODEXGRAPH** | *Pending verification* | *Pending verification* | *Pending verification* | *Pending verification* | Literature review |
-| **SubgraphRAG** | *Pending verification* | *Pending verification* | *Pending verification* | *Pending verification* | Literature review |
-| **GraphCoder** | *Pending verification* | *Pending verification* | *Pending verification* | *Pending verification* | Literature review |
-| **LocAgent** | *Pending verification* | *Pending verification* | *Pending verification* | *Pending verification* | Literature review |
-| **AgentDiet** | *Pending verification* | *Pending verification* | *Pending verification* | *Pending verification* | Literature review |
-| **Graphify** | *Pending evaluation* | *Pending evaluation* | *Pending evaluation* | *Pending evaluation* | Upstream candidate |
-| **GraphLox (Proposed)** | Context optimization over persistent KG | Persistent software KG (planned) | Core research direction (planned) | Core design goal (planned) | Research initialization |
+| System / Paper | Primary Focus | Graph / Retrieval Representation | Token-Budget Optimization | Dependency Preservation | Agent-Agnostic Interface | Verification Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **RepoGraph** (`arXiv:2410.14684`, ICLR 2025) | Repo-level SE navigation | Tree-sitter line-level code graph (`networkx`), ego-graph | Not addressed (fixed k-hop) | Partially addressed (def/ref edges) | Plug-in module (SWE-agent, Agentless) | Verified |
+| **Repoformer** (`arXiv:2403.10059`, ICML 2024) | Selective RAG for code completion | Self-evaluative skip/retrieve policy (no KG) | Not addressed (binary skip) | Not addressed | Model policy | Verified |
+| **CodexGraph** (`arXiv:2408.03910`) | LLM + code graph DB navigation | Static-analysis graph DB; LLM generates queries | Not addressed | Partially addressed (graph schema) | Graph DB query interface | Verified |
+| **SubgraphRAG** (`arXiv:2410.20724`) | KGQA grounding (WebQSP, CWQ) | Lightweight MLP + DDE triple scoring | Partially addressed (adjustable size) | Not applicable (KGQA) | Modular KGQA | Verified |
+| **GraphCoder** (`arXiv:2406.07003`) | Repo-level code completion | Statement-level CCG (CFG + CDG + DDG) | Not addressed (hop-bounded) | Fully addressed (CCG slicing) | Completion RAG | Verified |
+| **LocAgent** (`arXiv:2503.09089`) | Graph-guided code localization | Directed heterogeneous graph + LLM agent | Not addressed (localization focus) | Partially addressed (dependency edges) | Agent framework | Verified |
+| **AgentDiet** (`arXiv:2509.23586`) | Multi-turn trajectory reduction | Inference-time history purging (no KG) | Partially addressed (history reduction) | Not addressed | Agent trajectory wrapper | Verified |
+| **Graphify** (`v0.9.130`, `27692ddc`) | Multi-lang KG builder + MCP server | `tree-sitter` + NetworkX + Leiden/Louvain + trigram/IDF BFS/DFS | Partially addressed (post-hoc `char_budget`; 4–6x edge overrun) | Not addressed (node/edge metadata lines) | 13-tool MCP server (stdio/HTTP) | Source-audited |
+| **Aider RepoMap** (`paul-gauthier/aider`) | Budgeted repo signature map | Tree-sitter def/ref + Personalized PageRank | Fully addressed (binary search over `max_map_tokens`) | Partially addressed (signatures only; no Tier-3 bundling) | CLI / coding assistant | Verified (Phase 0.5) |
+| **PACMS** (`arXiv:2606.20047`, 2026) | Submodular agent context selection | Pooled agent memory/tool outputs (no code KG) | Fully addressed (budgeted submodular selection) | Not addressed (no AST dependency constraints) | Pluggable engine | Verified (Phase 0.5) |
+| **LaMR** (`arXiv:2605.15315`, 2026) | Multi-rubric code context pruning | Trained CRF + MoE over retrieved files | Fully addressed (tight token-budget pruning) | Fully addressed (semantic + dependency-support rubrics) | Agent pruner | Verified (Phase 0.5) |
+| **DyRetriever / DyCoder** (`arXiv:2608.01927`, 2026) | Partial dependency graph retrieval | On-demand LLM multi-hop dependency graph + similarity | Not addressed | Fully addressed (partial dependency graph) | Code gen framework | Verified (Phase 0.5) |
+| **ContextSniper** (`arXiv:2607.01916`, 2026) | Token-efficient code memory for repair | L0/L1/L2 AGFS hierarchy + RRF + intention gate | Fully addressed (`-38% to -51%` tokens on SWE-bench) | Partially addressed (L1 graph/import links) | Host-agent memory layer | Verified (Phase 0.5) |
+| **Stratum** (`arXiv:2610.36153`, 2026) | Cross-session repository memory | SQLite + HNSW + historical co-edit mining | Fully addressed (paged working set + token budget) | Partially addressed (co-edit + import links) | Page-safe agent tools | Verified (Phase 0.5) |
+| **GraphLox / ADCO v1.1 (Proposed)** | Training-free budgeted dependency bundling over persistent KG | Persistent AST KG (Graphify substrate) + Tier-3→Tier-2 1-hop bundling | **Core focus** (exact $\Delta F$, best-of-two, `Tok <= B`) | **Core focus** (1-hop `Tier 3 -> Tier 2` contract closure) | MCP / agent-agnostic adapter (planned) | Phase 0.5 Frozen |

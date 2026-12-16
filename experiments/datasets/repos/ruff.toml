@@ -1,0 +1,3 @@
+# Immutable historical benchmark fixture repositories (tree SHA-256 pinned in live_eval/dataset.py).
+# Excluded from Ruff linting/formatting just like tests/fixtures in pyproject.toml.
+extend-exclude = ["inventory_repo", "taskflow_repo"]

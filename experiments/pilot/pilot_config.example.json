@@ -1,0 +1,115 @@
+{
+  "experiment_id": "pilot_itsdangerous_3task_v1",
+  "description": "Development pilot comparing Arm A (Baseline) vs Arm B (GraphLox ADCO v1.2.1) on 3 manually defined coding tasks over pallets/itsdangerous@2.2.0 (completely disjoint from the 80 Phase 4 held-out SWE-bench tasks), evaluated with independent post-run acceptance tests.",
+  "repo": {
+    "repo_id": "pallets/itsdangerous",
+    "repo_url": "https://github.com/pallets/itsdangerous.git",
+    "local_path": "/tmp/graphlox_pilot_repos/itsdangerous",
+    "base_commit": "2.2.0",
+    "default_test_command": [
+      "pytest",
+      "-q",
+      "tests/test_itsdangerous/test_encoding.py",
+      "tests/test_itsdangerous/test_signer.py",
+      "tests/test_itsdangerous/test_serializer.py"
+    ]
+  },
+  "model": {
+    "model": "anthropic/claude-sonnet-4-20250514",
+    "temperature": 0.0,
+    "top_p": null,
+    "max_tokens": 4096,
+    "timeout_seconds": 120.0,
+    "seed": null,
+    "drop_params": true,
+    "api_key_env": "ANTHROPIC_API_KEY"
+  },
+  "limits": {
+    "max_turns": 12,
+    "max_tool_calls": 40,
+    "tool_timeout_seconds": 60.0,
+    "test_timeout_seconds": 180.0,
+    "max_file_read_bytes": 200000,
+    "max_tool_output_chars": 30000
+  },
+  "graphlox": {
+    "algorithm_version": "adco_v1_2_1",
+    "token_budget": 2000,
+    "assembly_mode": "fresh_render",
+    "include_edges": true,
+    "include_provenance_headers": true
+  },
+  "observability": {
+    "langfuse_enabled": false,
+    "capture_prompts_and_code": false,
+    "langfuse_host_env": "LANGFUSE_HOST",
+    "langfuse_public_key_env": "LANGFUSE_PUBLIC_KEY",
+    "langfuse_secret_key_env": "LANGFUSE_SECRET_KEY"
+  },
+  "output_dir": "experiments/pilot/runs",
+  "keep_workspaces": false,
+  "tasks": [
+    {
+      "task_id": "pilot_itsd_001_reject_empty_secret_keys",
+      "title": "Reject empty secret_key iterable in Signer and Serializer",
+      "task_kind": "bug_fix",
+      "description": "In `src/itsdangerous/signer.py`, passing an empty iterable as `secret_key` (for example `Signer([])`, `Signer(())`, or `Serializer([])`) currently succeeds during construction and later raises an opaque `IndexError` when `self.secret_key` or `derive_key` indexes `self.secret_keys[-1]`. Update `_make_keys_list` (or `Signer.__init__` and `Serializer.__init__`) so an empty `secret_key` iterable raises `ValueError(\"At least one secret key must be provided.\")` immediately on construction. Preserve all existing single-key and multi-key rotation behavior and add unit tests in `tests/test_itsdangerous/test_signer.py`.",
+      "test_command": [
+        "pytest",
+        "-q",
+        "tests/test_itsdangerous/test_signer.py",
+        "tests/test_itsdangerous/test_serializer.py"
+      ],
+      "acceptance_test_files": [
+        "experiments/pilot/acceptance_tests/test_pilot_itsd_001_empty_secret_keys.py"
+      ],
+      "explicit_constraints": [
+        "Raise ValueError with message mentioning 'secret key' when secret_keys is empty",
+        "Apply consistently to both Signer and Serializer",
+        "Preserve all existing single-key and multi-key behavior"
+      ],
+      "acceptance_notes": "Verified post-run via independent acceptance tests that fail on untouched pallets/itsdangerous@2.2.0."
+    },
+    {
+      "task_id": "pilot_itsd_002_timestamp_signer_get_age",
+      "title": "Add TimestampSigner.get_age helper method",
+      "task_kind": "feature",
+      "description": "In `src/itsdangerous/timed.py`, add a method `get_age(self, signed_value: str | bytes) -> int` on `TimestampSigner` that verifies the signature and parses the timestamp on `signed_value` (raising `BadSignature` / `BadTimeSignature` on invalid signatures or missing/malformed timestamps, matching `unsign`) and returns the integer age in seconds `self.get_timestamp() - timestamp` without enforcing `max_age` (so positive, zero, and negative ages for future timestamps are returned directly). Keep `TimestampSigner.unsign` backward-compatible and add unit tests in a new test module `tests/test_itsdangerous/test_timestamp_age.py` (without relying on `freezegun`).",
+      "test_command": [
+        "pytest",
+        "-q",
+        "tests/test_itsdangerous/test_signer.py",
+        "tests/test_itsdangerous/test_serializer.py"
+      ],
+      "acceptance_test_files": [
+        "experiments/pilot/acceptance_tests/test_pilot_itsd_002_timestamp_get_age.py"
+      ],
+      "explicit_constraints": [
+        "Return exact int age self.get_timestamp() - timestamp without enforcing max_age",
+        "Raise BadSignature or BadTimeSignature on invalid signatures or missing/malformed timestamps",
+        "Preserve existing TimestampSigner.unsign signature and exception semantics"
+      ],
+      "acceptance_notes": "Verified post-run via independent acceptance tests that fail on untouched pallets/itsdangerous@2.2.0."
+    },
+    {
+      "task_id": "pilot_itsd_003_verify_signature_key_index",
+      "title": "Add Signer.verify_signature_key_index and delegate verify_signature",
+      "task_kind": "feature",
+      "description": "In `src/itsdangerous/signer.py`, add a method `verify_signature_key_index(self, value: str | bytes, sig: str | bytes) -> int | None` on `Signer` that checks keys from newest to oldest (matching `verify_signature`) and returns the 0-based index into `self.secret_keys` of the first matching key, or `None` if base64 decoding fails or no key matches. Refactor `Signer.verify_signature` to return `self.verify_signature_key_index(value, sig) is not None` while keeping its return type strictly `bool`, and add unit tests in `tests/test_itsdangerous/test_signer.py`.",
+      "test_command": [
+        "pytest",
+        "-q",
+        "tests/test_itsdangerous/test_signer.py"
+      ],
+      "acceptance_test_files": [
+        "experiments/pilot/acceptance_tests/test_pilot_itsd_003_verify_signature_key_index.py"
+      ],
+      "explicit_constraints": [
+        "Return 0-based index into self.secret_keys checking newest-to-oldest",
+        "Return None when signature is invalid or malformed base64",
+        "Keep verify_signature return value strictly bool"
+      ],
+      "acceptance_notes": "Verified post-run via independent acceptance tests that fail on untouched pallets/itsdangerous@2.2.0."
+    }
+  ]
+}

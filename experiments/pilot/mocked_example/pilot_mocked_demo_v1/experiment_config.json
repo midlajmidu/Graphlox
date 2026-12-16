@@ -1,0 +1,93 @@
+{
+  "description": "MOCKED example experiment output (schema 1.1.0-pilot; zero real API calls).",
+  "experiment_id": "pilot_mocked_demo_v1",
+  "graphlox": {
+    "algorithm_version": "adco_v1_2_1",
+    "assembly_mode": "fresh_render",
+    "include_edges": true,
+    "include_provenance_headers": true,
+    "token_budget": 1200
+  },
+  "keep_workspaces": false,
+  "limits": {
+    "max_file_read_bytes": 200000,
+    "max_tool_calls": 20,
+    "max_tool_output_chars": 30000,
+    "max_turns": 10,
+    "test_timeout_seconds": 180.0,
+    "tool_timeout_seconds": 60.0
+  },
+  "model": {
+    "api_base_env": null,
+    "api_key_env": null,
+    "drop_params": true,
+    "extra_params": {},
+    "max_tokens": 4096,
+    "model": "anthropic/claude-sonnet-4-20250514",
+    "seed": null,
+    "temperature": 0.0,
+    "timeout_seconds": 120.0,
+    "top_p": null
+  },
+  "observability": {
+    "capture_prompts_and_code": false,
+    "langfuse_enabled": false,
+    "langfuse_host_env": "LANGFUSE_HOST",
+    "langfuse_public_key_env": "LANGFUSE_PUBLIC_KEY",
+    "langfuse_secret_key_env": "LANGFUSE_SECRET_KEY"
+  },
+  "output_dir": "experiments/pilot/mocked_example",
+  "repo": {
+    "base_commit": "9cd09749171e40e66303c4f9860e4a703c672dce",
+    "default_test_command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "local_path": "/tmp/graphlox_mock_demo/demo_billing",
+    "repo_id": "mocked/demo_billing",
+    "repo_url": "https://example.invalid/mocked/demo_billing.git"
+  },
+  "system_prompt": "You are an expert Python software engineer working inside an isolated repository workspace. Complete the assigned coding task cleanly and minimally using the provided repository tools (`list_files`, `search_code`, `read_file`, `edit_file`, `run_tests`). Verify your edits with `run_tests` before finishing. When done, respond with a concise final summary describing the root cause, edits made, and test results.",
+  "tasks": [
+    {
+      "acceptance_notes": "",
+      "acceptance_test_command": null,
+      "acceptance_test_files": [],
+      "description": "Fix `apply_discount` in `billing/pricing.py` so it subtracts the clamped discount rate from `clamp_rate`.",
+      "explicit_constraints": [],
+      "task_id": "mock_task_01_discount_sign",
+      "task_kind": "bug_fix",
+      "test_command": [
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_billing.py",
+        "-k",
+        "test_apply_discount"
+      ],
+      "title": "Fix apply_discount sign bug"
+    },
+    {
+      "acceptance_notes": "",
+      "acceptance_test_command": null,
+      "acceptance_test_files": [],
+      "description": "Update `compute_tax` in `billing/pricing.py` to validate `tax_rate` via `clamp_rate` so negative tax rates raise `ValueError`.",
+      "explicit_constraints": [],
+      "task_id": "mock_task_02_tax_validation",
+      "task_kind": "bug_fix",
+      "test_command": [
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_billing.py",
+        "-k",
+        "test_compute_tax_rejects_negative"
+      ],
+      "title": "Validate negative tax_rate in compute_tax"
+    }
+  ]
+}

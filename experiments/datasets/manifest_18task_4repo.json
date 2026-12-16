@@ -1,0 +1,273 @@
+{
+  "repo_disjoint_verified": true,
+  "repositories": {
+    "billing_demo": {
+      "file_count": 5,
+      "repo_id": "repo_15758f5613dc1fca",
+      "root": "examples/billing_demo",
+      "snapshot_sha256": "88a86af0aa9373dd6357100c7112612a53a10fee2823cdbd28532d7d65dd00c7",
+      "total_bytes": 2897
+    },
+    "graphlox_src": {
+      "file_count": 61,
+      "repo_id": "repo_f14fc0900a054eca",
+      "root": "src",
+      "snapshot_sha256": "84b286e61791ff69fdeb1885442c627981e7c22705d0b008ad1d98dd6952aea2",
+      "total_bytes": 496362
+    },
+    "sample_repo": {
+      "file_count": 6,
+      "repo_id": "repo_01f290c7f88b70fa",
+      "root": "tests/fixtures/python_repositories/sample_repo",
+      "snapshot_sha256": "f450c9623807966b2bebfb60aef8e733f50e49d50f488eab865dcbae1cba26ba",
+      "total_bytes": 1718
+    },
+    "taskflow_repo": {
+      "file_count": 7,
+      "repo_id": "repo_ca6695655d55f3f0",
+      "root": "experiments/datasets/repos/taskflow_repo",
+      "snapshot_sha256": "3ee0bdeefca788efa5ae5fa711206ad6978c107d162df1562a222426601c8788",
+      "total_bytes": 6747
+    }
+  },
+  "schema_version": "1.0",
+  "tasks": [
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "AuthService.verify",
+        "normalize_token"
+      ],
+      "repo_name": "sample_repo",
+      "repo_root": "tests/fixtures/python_repositories/sample_repo",
+      "split": "calibration",
+      "task_id": "cal_01_auth_verify",
+      "task_kind": "bug_fix",
+      "task_text": "Fix `AuthService.verify` in pkg/service.py when calling `normalize_token`"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "BaseService",
+        "AuthService"
+      ],
+      "repo_name": "sample_repo",
+      "repo_root": "tests/fixtures/python_repositories/sample_repo",
+      "split": "calibration",
+      "task_id": "cal_02_base_service",
+      "task_kind": "refactor",
+      "task_text": "Refactor `BaseService` inheritance contract in pkg/base.py and `AuthService`"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "normalize_token",
+        "test_verify_flow"
+      ],
+      "repo_name": "sample_repo",
+      "repo_root": "tests/fixtures/python_repositories/sample_repo",
+      "split": "calibration",
+      "task_id": "cal_03_token_helper",
+      "task_kind": "test",
+      "task_text": "Add edge-case tests for `normalize_token` in pkg/helpers.py"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "InvoiceCalculator.calculate_total",
+        "PercentageDiscount.apply",
+        "normalize_currency"
+      ],
+      "repo_name": "billing_demo",
+      "repo_root": "examples/billing_demo",
+      "split": "calibration",
+      "task_id": "cal_04_invoice_total",
+      "task_kind": "bug_fix",
+      "task_text": "Fix `InvoiceCalculator.calculate_total` in billing/invoice.py when applying `PercentageDiscount.apply` and calling `normalize_currency`"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "DiscountPolicy",
+        "PercentageDiscount",
+        "round_cents"
+      ],
+      "repo_name": "billing_demo",
+      "repo_root": "examples/billing_demo",
+      "split": "calibration",
+      "task_id": "cal_05_discount_hierarchy",
+      "task_kind": "feature",
+      "task_text": "Extend `DiscountPolicy` and `PercentageDiscount` in billing/discounts.py using `round_cents`"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "test_invoice_calculator_applies_percentage_discount",
+        "InvoiceSummary"
+      ],
+      "repo_name": "billing_demo",
+      "repo_root": "examples/billing_demo",
+      "split": "calibration",
+      "task_id": "cal_06_invoice_tests",
+      "task_kind": "test",
+      "task_text": "Expand `test_invoice_calculator_applies_percentage_discount` for `InvoiceSummary`"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "WorkflowDAG.topological_order",
+        "CycleDetectedError"
+      ],
+      "repo_name": "taskflow_repo",
+      "repo_root": "experiments/datasets/repos/taskflow_repo",
+      "split": "test",
+      "task_id": "test_01_dag_cycle",
+      "task_kind": "bug_fix",
+      "task_text": "Fix `WorkflowDAG.topological_order` cycle detection raising `CycleDetectedError` in taskflow/dag.py"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "ExponentialBackoffPolicy.compute_delay",
+        "RetryPolicy"
+      ],
+      "repo_name": "taskflow_repo",
+      "repo_root": "experiments/datasets/repos/taskflow_repo",
+      "split": "test",
+      "task_id": "test_02_retry_backoff",
+      "task_kind": "feature",
+      "task_text": "Update `ExponentialBackoffPolicy.compute_delay` inheriting from `RetryPolicy` in taskflow/retry.py"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "WorkflowRunner.run_task_with_retry",
+        "RetryExhaustedError",
+        "ExecutionLedger.record"
+      ],
+      "repo_name": "taskflow_repo",
+      "repo_root": "experiments/datasets/repos/taskflow_repo",
+      "split": "test",
+      "task_id": "test_03_runner_retry",
+      "task_kind": "bug_fix",
+      "task_text": "Fix `WorkflowRunner.run_task_with_retry` raising `RetryExhaustedError` and recording `RunRecord` in `ExecutionLedger`"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "ExecutionLedger.success_rate",
+        "ExecutionLedger.history_for"
+      ],
+      "repo_name": "taskflow_repo",
+      "repo_root": "experiments/datasets/repos/taskflow_repo",
+      "split": "test",
+      "task_id": "test_04_ledger_rate",
+      "task_kind": "refactor",
+      "task_text": "Refactor `ExecutionLedger.success_rate` and `history_for` in taskflow/ledger.py"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "WorkflowRunner.execute_workflow",
+        "WorkflowDAG.topological_order",
+        "test_workflow_runner_executes_dag_in_order"
+      ],
+      "repo_name": "taskflow_repo",
+      "repo_root": "experiments/datasets/repos/taskflow_repo",
+      "split": "test",
+      "task_id": "test_05_workflow_exec",
+      "task_kind": "explain",
+      "task_text": "Explain `WorkflowRunner.execute_workflow` calling `topological_order` tested by `test_workflow_runner_executes_dag_in_order`"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "compute_fixed_seed_ppr"
+      ],
+      "repo_name": "graphlox_src",
+      "repo_root": "src",
+      "split": "test",
+      "task_id": "test_06_ppr_dangling",
+      "task_kind": "bug_fix",
+      "task_text": "Fix `compute_fixed_seed_ppr` dangling node handling in intelligence/ppr.py"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "generate_candidates",
+        "expand_dependencies"
+      ],
+      "repo_name": "graphlox_src",
+      "repo_root": "src",
+      "split": "test",
+      "task_id": "test_07_candidate_gen",
+      "task_kind": "feature",
+      "task_text": "Update `generate_candidates` and `expand_dependencies` priority damping"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "ADCOObjectiveEvaluator.marginal_gain",
+        "apply_bundle"
+      ],
+      "repo_name": "graphlox_src",
+      "repo_root": "src",
+      "split": "test",
+      "task_id": "test_08_adco_objective",
+      "task_kind": "bug_fix",
+      "task_text": "Verify `ADCOObjectiveEvaluator.marginal_gain` and `apply_bundle` monotonicity"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "build_and_degrade_bundle",
+        "mandatory_dependencies_for"
+      ],
+      "repo_name": "graphlox_src",
+      "repo_root": "src",
+      "split": "test",
+      "task_id": "test_09_mandatory_bundles",
+      "task_kind": "explain",
+      "task_text": "Inspect `build_and_degrade_bundle` and `mandatory_dependencies_for` 1-hop rules"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "SQLiteGraphStore.save_graph",
+        "SQLiteGraphStore.load_graph"
+      ],
+      "repo_name": "graphlox_src",
+      "repo_root": "src",
+      "split": "test",
+      "task_id": "test_10_sqlite_store",
+      "task_kind": "bug_fix",
+      "task_text": "Audit `SQLiteGraphStore.save_graph` and `load_graph` transaction safety"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "build_evidence_provenance",
+        "build_selection_provenance"
+      ],
+      "repo_name": "graphlox_src",
+      "repo_root": "src",
+      "split": "test",
+      "task_id": "test_11_provenance_freshness",
+      "task_kind": "bug_fix",
+      "task_text": "Fix `build_evidence_provenance` freshness verification with `SourceHashProvider`"
+    },
+    {
+      "explicit_constraints": [],
+      "gold_symbol_names": [
+        "reconcile_two_zone_turn",
+        "acknowledge_delivery"
+      ],
+      "repo_name": "graphlox_src",
+      "repo_root": "src",
+      "split": "test",
+      "task_id": "test_12_two_zone_session",
+      "task_kind": "explain",
+      "task_text": "Explain `reconcile_two_zone_turn` and `acknowledge_delivery` in session.py"
+    }
+  ]
+}

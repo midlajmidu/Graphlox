@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Post-Acceptance Benchmark: Task Success Rate by Category (12 Tasks x 5 Arms, qwen3:1.7b)</text>
+<line x1="65" y1="290" x2="920" y2="290" stroke="#64748b" stroke-width="1.5"/>
+<line x1="65" y1="75" x2="65" y2="290" stroke="#64748b" stroke-width="1.5"/>
+<line x1="60" y1="290.0" x2="920" y2="290.0" stroke="#e2e8f0" stroke-width="1"/><text x="55" y="294.0" text-anchor="end" font-family="sans-serif" font-size="10" fill="#475569">0%</text>
+<line x1="60" y1="240.0" x2="920" y2="240.0" stroke="#e2e8f0" stroke-width="1"/><text x="55" y="244.0" text-anchor="end" font-family="sans-serif" font-size="10" fill="#475569">25%</text>
+<line x1="60" y1="190.0" x2="920" y2="190.0" stroke="#e2e8f0" stroke-width="1"/><text x="55" y="194.0" text-anchor="end" font-family="sans-serif" font-size="10" fill="#475569">50%</text>
+<line x1="60" y1="140.0" x2="920" y2="140.0" stroke="#e2e8f0" stroke-width="1"/><text x="55" y="144.0" text-anchor="end" font-family="sans-serif" font-size="10" fill="#475569">75%</text>
+<line x1="60" y1="90.0" x2="920" y2="90.0" stroke="#e2e8f0" stroke-width="1"/><text x="55" y="94.0" text-anchor="end" font-family="sans-serif" font-size="10" fill="#475569">100%</text>
+<rect x="85" y="90.0" width="22" height="200.0" fill="#f59e0b"/><text x="96" y="85.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">100</text>
+<rect x="111" y="290.0" width="22" height="0.0" fill="#ef4444"/><text x="122" y="285.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">0</text>
+<rect x="137" y="90.0" width="22" height="200.0" fill="#3b82f6"/><text x="148" y="85.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">100</text>
+<rect x="163" y="223.3" width="22" height="66.7" fill="#8b5cf6"/><text x="174" y="218.3" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">33</text>
+<rect x="189" y="90.0" width="22" height="200.0" fill="#059669"/><text x="200" y="85.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">100</text>
+<text x="148" y="310" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#1e293b">Bug Fix (n=3)</text>
+<rect x="250" y="90.0" width="22" height="200.0" fill="#f59e0b"/><text x="261" y="85.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">100</text>
+<rect x="276" y="90.0" width="22" height="200.0" fill="#ef4444"/><text x="287" y="85.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">100</text>
+<rect x="302" y="156.7" width="22" height="133.3" fill="#3b82f6"/><text x="313" y="151.7" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">67</text>
+<rect x="328" y="156.7" width="22" height="133.3" fill="#8b5cf6"/><text x="339" y="151.7" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">67</text>
+<rect x="354" y="156.7" width="22" height="133.3" fill="#059669"/><text x="365" y="151.7" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">67</text>
+<text x="313" y="310" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#1e293b">Feature (n=3)</text>
+<rect x="415" y="156.7" width="22" height="133.3" fill="#f59e0b"/><text x="426" y="151.7" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">67</text>
+<rect x="441" y="223.3" width="22" height="66.7" fill="#ef4444"/><text x="452" y="218.3" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">33</text>
+<rect x="467" y="156.7" width="22" height="133.3" fill="#3b82f6"/><text x="478" y="151.7" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">67</text>
+<rect x="493" y="156.7" width="22" height="133.3" fill="#8b5cf6"/><text x="504" y="151.7" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">67</text>
+<rect x="519" y="156.7" width="22" height="133.3" fill="#059669"/><text x="530" y="151.7" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">67</text>
+<text x="478" y="310" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#1e293b">Refactor (n=3)</text>
+<rect x="580" y="223.3" width="22" height="66.7" fill="#f59e0b"/><text x="591" y="218.3" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">33</text>
+<rect x="606" y="290.0" width="22" height="0.0" fill="#ef4444"/><text x="617" y="285.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">0</text>
+<rect x="632" y="290.0" width="22" height="0.0" fill="#3b82f6"/><text x="643" y="285.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">0</text>
+<rect x="658" y="290.0" width="22" height="0.0" fill="#8b5cf6"/><text x="669" y="285.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">0</text>
+<rect x="684" y="290.0" width="22" height="0.0" fill="#059669"/><text x="695" y="285.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">0</text>
+<text x="643" y="310" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#1e293b">Dep Trace (n=3)</text>
+<rect x="745" y="140.0" width="22" height="150.0" fill="#f59e0b"/><text x="756" y="135.0" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">75</text>
+<rect x="771" y="223.3" width="22" height="66.7" fill="#ef4444"/><text x="782" y="218.3" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">33</text>
+<rect x="797" y="173.3" width="22" height="116.7" fill="#3b82f6"/><text x="808" y="168.3" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">58</text>
+<rect x="823" y="206.7" width="22" height="83.3" fill="#8b5cf6"/><text x="834" y="201.7" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">42</text>
+<rect x="849" y="173.3" width="22" height="116.7" fill="#059669"/><text x="860" y="168.3" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#0f172a">58</text>
+<text x="808" y="310" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#1e293b">ALL TASKS (n=12)</text>
+<rect x="90" y="345" width="12" height="12" fill="#f59e0b"/><text x="108" y="355" font-family="sans-serif" font-size="10.5" fill="#334155">BM25 Flat</text>
+<rect x="260" y="345" width="12" height="12" fill="#ef4444"/><text x="278" y="355" font-family="sans-serif" font-size="10.5" fill="#334155">ADCO v1.1 (Frozen)</text>
+<rect x="430" y="345" width="12" height="12" fill="#3b82f6"/><text x="448" y="355" font-family="sans-serif" font-size="10.5" fill="#334155">H1: Edit Fidelity</text>
+<rect x="600" y="345" width="12" height="12" fill="#8b5cf6"/><text x="618" y="355" font-family="sans-serif" font-size="10.5" fill="#334155">H2: Callable Anchor</text>
+<rect x="770" y="345" width="12" height="12" fill="#059669"/><text x="788" y="355" font-family="sans-serif" font-size="10.5" fill="#334155">H3: v1.2 Candidate</text>
+</svg>

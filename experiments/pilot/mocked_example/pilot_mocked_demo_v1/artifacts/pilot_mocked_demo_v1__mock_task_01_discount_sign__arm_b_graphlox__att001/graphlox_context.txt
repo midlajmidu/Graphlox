@@ -1,0 +1,22 @@
+# GraphLox Selected Context | repo=repo_17868ff9b22ec193
+---
+[T3] billing/pricing.py L5-L8 | billing.pricing.apply_discount
+def apply_discount(amount: float, rate: float) -> float:
+    """Apply percentage discount (BUG: adds instead of subtracts)."""
+    eff = clamp_rate(rate)
+    return amount * (1.0 + eff)
+---
+[T3] billing/pricing.py L10-L12 | billing.pricing.compute_tax
+def compute_tax(amount: float, tax_rate: float) -> float:
+    """Compute tax amount (BUG: missing clamp_rate negative validation)."""
+    return amount * tax_rate
+---
+[T3] billing/rules.py L3-L7 | billing.rules.clamp_rate
+def clamp_rate(rate: float) -> float:
+    """Clamp rate into [0.0, 1.0]."""
+    if rate < 0.0:
+        raise ValueError('Rate must be non-negative')
+    return min(rate, 1.0)
+---
+# Preserved Dependencies
+EDGE sym_7037d99643a67465 --calls[EXTRACTED]--> sym_205337bbf015624a @L7

@@ -1,0 +1,53 @@
+# Third-Party Notices for GraphLox
+
+GraphLox is licensed under the Apache License, Version 2.0 (see `LICENSE`).
+This file documents the direct third-party dependencies declared in `pyproject.toml` and locked in `uv.lock` as of Phase 1.2.
+
+---
+
+## Core Runtime Dependencies
+
+### 1. tree-sitter
+- **Version constraint / locked:** `>=0.25,<0.28` (`0.27.0` in `uv.lock`)
+- **License:** MIT License
+- **Source URL:** https://github.com/tree-sitter/py-tree-sitter
+- **Notice obligations:** Retain copyright and MIT permission notice in redistributions; bundles the C `tree-sitter` runtime (MIT).
+
+### 2. tree-sitter-python
+- **Version constraint / locked:** `>=0.25,<0.26` (`0.25.0` in `uv.lock`)
+- **License:** MIT License
+- **Source URL:** https://github.com/tree-sitter/tree-sitter-python
+- **Notice obligations:** Retain copyright and MIT permission notice in redistributions.
+
+### 3. networkx
+- **Version constraint / locked:** `>=3.7,<4.0` (`3.7` in `uv.lock`)
+- **License:** BSD-3-Clause License
+- **Source URL:** https://github.com/networkx/networkx
+- **Notice obligations:** Retain copyright notice, conditions, disclaimer, and non-endorsement clause in source/binary redistributions.
+
+### 4. tiktoken
+- **Version constraint / locked:** `>=0.14,<1.0` (`0.14.0` in `uv.lock`)
+- **License:** MIT License
+- **Source URL:** https://github.com/openai/tiktoken
+- **Notice obligations:** Retain copyright and MIT permission notice; transitively depends on `regex` (Apache-2.0) and `requests` (Apache-2.0) + `urllib3` (MIT), `idna` (BSD-3-Clause), `charset-normalizer` (MIT), `certifi` (MPL-2.0).
+
+---
+
+## Optional Experimental Dependencies (`[project.optional-dependencies] experiments`)
+
+### 5. scipy
+- **Version constraint / locked:** `>=1.16,<2.0` (optional; not installed in default core environment)
+- **License:** BSD-3-Clause License (bundles HiGHS under MIT License and other permissively licensed scientific routines; see SciPy's `LICENSES_bundled.txt`)
+- **Source URL:** https://github.com/scipy/scipy
+- **Notice obligations:** Retain BSD-3-Clause and bundled third-party notices in any binary distribution that includes SciPy.
+
+---
+
+## Development Dependencies (`[project.optional-dependencies] dev`)
+
+| Package | Constraint / Locked | License | Source URL |
+| :--- | :--- | :--- | :--- |
+| `pytest` | `>=9.0,<10.0` (`9.2.0`) | MIT | https://github.com/pytest-dev/pytest |
+| `pytest-cov` | `>=7.0,<8.0` (`7.1.0`) | MIT | https://github.com/pytest-dev/pytest-cov |
+| `ruff` | `>=0.17,<1.0` (`0.17.7`) | MIT | https://github.com/astral-sh/ruff |
+| `mypy` | `>=2.0,<3.0` (`2.4.1`) | MIT | https://github.com/python/mypy |

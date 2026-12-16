@@ -1,0 +1,13 @@
+# Optional runtime dependencies for the GraphLox Controlled Coding Pilot Runner.
+# Core GraphLox and frozen Phase 4 packages do NOT require these packages.
+#
+# Usage with uv (keeps core uv.lock untouched):
+#   uv run --with litellm graphlox pilot preflight --config experiments/pilot/pilot_config.example.json
+#   uv run --with litellm --with langfuse graphlox pilot run --config experiments/pilot/pilot_config.example.json
+#
+# Or install into a dedicated virtualenv:
+#   uv pip install -r experiments/pilot/requirements-pilot.txt
+
+litellm>=1.60.0,<2.0.0
+# Optional observability (uncomment if enabling Langfuse):
+# langfuse>=2.50.0,<4.0.0

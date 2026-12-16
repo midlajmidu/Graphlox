@@ -1,0 +1,70 @@
+# GraphLox Selected Context | repo=repo_e9fd9e2112652d4f
+---
+[UNRESOLVED_SYMBOL_MENTION: ValueError]
+---
+[T2] billing/__init__.py | billing
+# module: billing
+---
+[T2] billing/__init__.py | billing.import:from billing.pricing import apply_discount, compute_tax
+from billing.pricing import apply_discount, compute_tax
+---
+[T2] billing/pricing.py | billing.pricing
+# module: billing.pricing
+def apply_discount(amount: float, rate: float) -> float: ...
+def compute_tax(amount: float, tax_rate: float) -> float: ...
+---
+[T2] billing/pricing.py | billing.pricing.import:from billing.rules import clamp_rate
+from billing.rules import clamp_rate
+---
+[T3] billing/pricing.py L5-L8 | billing.pricing.apply_discount
+def apply_discount(amount: float, rate: float) -> float:
+    """Apply percentage discount (BUG: adds instead of subtracts)."""
+    eff = clamp_rate(rate)
+    return amount * (1.0 + eff)
+---
+[T3] billing/pricing.py L10-L12 | billing.pricing.compute_tax
+def compute_tax(amount: float, tax_rate: float) -> float:
+    """Compute tax amount (BUG: missing clamp_rate negative validation)."""
+    return amount * tax_rate
+---
+[T2] billing/rules.py | billing.rules
+# module: billing.rules
+def clamp_rate(rate: float) -> float: ...
+---
+[T3] billing/rules.py L3-L7 | billing.rules.clamp_rate
+def clamp_rate(rate: float) -> float:
+    """Clamp rate into [0.0, 1.0]."""
+    if rate < 0.0:
+        raise ValueError('Rate must be non-negative')
+    return min(rate, 1.0)
+---
+[T2] tests/test_billing.py | tests.test_billing.import:import pytest
+import pytest
+---
+[T2] tests/test_billing.py | tests.test_billing.import:from billing.pricing import apply_discount, compute_tax
+from billing.pricing import apply_discount, compute_tax
+---
+[T3] tests/test_billing.py L4-L5 | tests.test_billing.test_apply_discount
+def test_apply_discount() -> None:
+    assert apply_discount(100.0, 0.2) == pytest.approx(80.0)
+---
+[T3] tests/test_billing.py L7-L10 | tests.test_billing.test_compute_tax_rejects_negative
+def test_compute_tax_rejects_negative() -> None:
+    with pytest.raises(ValueError):
+        compute_tax(100.0, -0.05)
+    assert compute_tax(100.0, 0.1) == pytest.approx(10.0)
+---
+# Preserved Dependencies
+EDGE sym_03370cad520502f1 --calls[EXTRACTED]--> sym_692643e00abc149c @L7
+EDGE sym_33fb9d89ec10922d --contains[EXTRACTED]--> sym_692643e00abc149c @L3
+EDGE sym_48826a364728e918 --calls[EXTRACTED]--> sym_e8a142a7e0e9ab8c @L10
+EDGE sym_48826a364728e918 --tests[INFERRED]--> sym_e8a142a7e0e9ab8c @L10
+EDGE sym_49063e44b1e81bfe --contains[EXTRACTED]--> sym_925f0729752e7086 @L1
+EDGE sym_49063e44b1e81bfe --imports[EXTRACTED]--> sym_03370cad520502f1 @L1
+EDGE sym_49063e44b1e81bfe --imports[EXTRACTED]--> sym_e8a142a7e0e9ab8c @L1
+EDGE sym_4dd34c4f5cb89d2c --contains[EXTRACTED]--> sym_03370cad520502f1 @L5
+EDGE sym_4dd34c4f5cb89d2c --contains[EXTRACTED]--> sym_a20cb60bbbfbc0a2 @L3
+EDGE sym_4dd34c4f5cb89d2c --contains[EXTRACTED]--> sym_e8a142a7e0e9ab8c @L10
+EDGE sym_4dd34c4f5cb89d2c --imports[EXTRACTED]--> sym_692643e00abc149c @L3
+EDGE sym_fbc48e29555b988d --calls[EXTRACTED]--> sym_03370cad520502f1 @L5
+EDGE sym_fbc48e29555b988d --tests[INFERRED]--> sym_03370cad520502f1 @L5

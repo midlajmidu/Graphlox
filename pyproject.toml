@@ -4,29 +4,66 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "graphlox"
-version = "0.0.1"
-description = "An Agent-Agnostic Knowledge Graph Framework for Context Optimization in AI-Assisted Software Development (Research Initialization)"
+version = "0.1.0"
+description = "An Agent-Agnostic Knowledge Graph Framework for Context Optimization in AI-Assisted Software Development"
 readme = "README.md"
-requires-python = ">=3.11"
-dependencies = []
+license = "Apache-2.0"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES"]
+requires-python = ">=3.12"
+dependencies = [
+    "tree-sitter>=0.25,<0.28",
+    "tree-sitter-python>=0.25,<0.26",
+    "networkx>=3.7,<4.0",
+    "tiktoken>=0.14,<1.0",
+]
 
 [project.optional-dependencies]
-dev = [
-    "pytest>=8.0",
-    "ruff>=0.4.0",
+experiments = [
+    "scipy>=1.16,<2.0",
 ]
+dev = [
+    "pytest>=9.0,<10.0",
+    "pytest-cov>=7.0,<8.0",
+    "ruff>=0.17,<1.0",
+    "mypy>=2.0,<3.0",
+]
+
+[project.scripts]
+graphlox = "graphlox.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+norecursedirs = ["fixtures"]
 pythonpath = ["src"]
 addopts = "-q"
 
 [tool.ruff]
 line-length = 100
-target-version = "py311"
+target-version = "py312"
+extend-exclude = ["tests/fixtures"]
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP"]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+disallow_untyped_defs = true
+packages = ["graphlox"]
+mypy_path = "src"
+
+[[tool.mypy.overrides]]
+module = [
+    "networkx.*",
+    "numpy.*",
+    "scipy.*",
+    "tree_sitter.*",
+    "tree_sitter_python.*",
+    "tiktoken.*",
+]
+ignore_missing_imports = true

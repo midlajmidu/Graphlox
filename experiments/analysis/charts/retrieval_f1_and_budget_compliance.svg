@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="506" viewBox="0 0 860 506">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="30" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#111827">Exact Token-Budget Compliance Rate Across 54 Controlled Runs (B=400, 1000, 2000)</text>
+<text x="20" y="52" font-family="system-ui, sans-serif" font-size="12" fill="#4b5563">Percentage of runs satisfying Tok(Render) <= B under tiktoken cl100k_base</text>
+<text x="218" y="93" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#1f2937">naive_file_scan</text>
+<rect x="230" y="74" width="535" height="28" rx="4" fill="#f3f4f6"/>
+<rect x="230" y="74" width="535.0" height="28" rx="4" fill="#9ca3af"/>
+<text x="775" y="93" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">100.0%</text>
+<text x="218" y="133" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#1f2937">bm25_flat</text>
+<rect x="230" y="114" width="535" height="28" rx="4" fill="#f3f4f6"/>
+<rect x="230" y="114" width="535.0" height="28" rx="4" fill="#6b7280"/>
+<text x="775" y="133" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">100.0%</text>
+<text x="218" y="173" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#1f2937">aider_repomap_style</text>
+<rect x="230" y="154" width="535" height="28" rx="4" fill="#f3f4f6"/>
+<rect x="230" y="154" width="535.0" height="28" rx="4" fill="#8b5cf6"/>
+<text x="775" y="173" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">100.0%</text>
+<text x="218" y="213" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#1f2937">pacms_flat_submodular</text>
+<rect x="230" y="194" width="535" height="28" rx="4" fill="#f3f4f6"/>
+<rect x="230" y="194" width="535.0" height="28" rx="4" fill="#d97706"/>
+<text x="775" y="213" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">100.0%</text>
+<text x="218" y="253" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#1f2937">graphify_bfs_style</text>
+<rect x="230" y="234" width="535" height="28" rx="4" fill="#f3f4f6"/>
+<rect x="230" y="234" width="307.1" height="28" rx="4" fill="#dc2626"/>
+<text x="775" y="253" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">57.4%</text>
+<text x="218" y="293" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#1f2937">adco_v1_1_fresh</text>
+<rect x="230" y="274" width="535" height="28" rx="4" fill="#f3f4f6"/>
+<rect x="230" y="274" width="535.0" height="28" rx="4" fill="#2563eb"/>
+<text x="775" y="293" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">100.0%</text>
+<text x="218" y="333" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#1f2937">adco_v1_1_two_zone</text>
+<rect x="230" y="314" width="535" height="28" rx="4" fill="#f3f4f6"/>
+<rect x="230" y="314" width="535.0" height="28" rx="4" fill="#1d4ed8"/>
+<text x="775" y="333" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">100.0%</text>
+<text x="218" y="373" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#1f2937">adco_ablation_no_ppr</text>
+<rect x="230" y="354" width="535" height="28" rx="4" fill="#f3f4f6"/>
+<rect x="230" y="354" width="535.0" height="28" rx="4" fill="#60a5fa"/>
+<text x="775" y="373" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">100.0%</text>
+<text x="218" y="413" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#1f2937">adco_ablation_no_bundling</text>
+<rect x="230" y="394" width="535" height="28" rx="4" fill="#f3f4f6"/>
+<rect x="230" y="394" width="535.0" height="28" rx="4" fill="#f59e0b"/>
+<text x="775" y="413" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">100.0%</text>
+<text x="218" y="453" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#1f2937">milp_oracle</text>
+<rect x="230" y="434" width="535" height="28" rx="4" fill="#f3f4f6"/>
+<rect x="230" y="434" width="535.0" height="28" rx="4" fill="#059669"/>
+<text x="775" y="453" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">100.0%</text>
+</svg>

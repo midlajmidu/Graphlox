@@ -1,0 +1,10 @@
+diff --git a/billing/pricing.py b/billing/pricing.py
+index 514a4f0..e18a268 100644
+--- a/billing/pricing.py
++++ b/billing/pricing.py
+@@ -9,4 +9,4 @@ def apply_discount(amount: float, rate: float) -> float:
+ 
+ def compute_tax(amount: float, tax_rate: float) -> float:
+     """Compute tax amount (BUG: missing clamp_rate negative validation)."""
+-    return amount * tax_rate
++    return amount * clamp_rate(tax_rate)

@@ -1,0 +1,17 @@
+{
+  "elapsed_seconds": 181.27,
+  "git_head": "5bd9499",
+  "live_llm_evaluation_status": "not_run_offline_no_external_credentials",
+  "packages": {
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "tiktoken": "0.14.0",
+    "tree-sitter": "0.27.0",
+    "tree-sitter-python": "0.25.0"
+  },
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "python_version": "3.12.11",
+  "total_runs_exp1": 540,
+  "total_turns_exp2": 24
+}

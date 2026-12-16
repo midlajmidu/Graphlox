@@ -1,0 +1,1010 @@
+{
+  "by_arm": {
+    "bm25_flat": {
+      "runs": 12,
+      "pass_count": 9,
+      "pass_rate": 0.75,
+      "code_pass_count": 8,
+      "code_pass_rate": 0.8889,
+      "trace_pass_count": 1,
+      "mean_trace_recall": 0.3333,
+      "existing_target_t3_count": 7,
+      "existing_target_t3_rate": 1.0,
+      "budget_compliance": 1.0,
+      "mean_context_tokens": 697.8,
+      "mean_reduction_pct": 53.33,
+      "mean_gold_recall": 0.6347,
+      "mean_gold_f1": 0.468,
+      "mean_dep_v1_1": 0.2943,
+      "mean_dep_callable": 0.4555,
+      "mean_retrieval_ms": 171.88,
+      "mean_llm_ms": 5302.1,
+      "mean_input_tokens": 905.5,
+      "mean_output_tokens": 92.6,
+      "total_api_cost_usd": 0.0
+    },
+    "adco_v1_1": {
+      "runs": 12,
+      "pass_count": 4,
+      "pass_rate": 0.3333,
+      "code_pass_count": 4,
+      "code_pass_rate": 0.4444,
+      "trace_pass_count": 0,
+      "mean_trace_recall": 0.3833,
+      "existing_target_t3_count": 1,
+      "existing_target_t3_rate": 0.1429,
+      "budget_compliance": 1.0,
+      "mean_context_tokens": 691.8,
+      "mean_reduction_pct": 53.67,
+      "mean_gold_recall": 0.6097,
+      "mean_gold_f1": 0.2575,
+      "mean_dep_v1_1": 1.0,
+      "mean_dep_callable": 0.8306,
+      "mean_retrieval_ms": 824.52,
+      "mean_llm_ms": 3848.1,
+      "mean_input_tokens": 906.5,
+      "mean_output_tokens": 57.4,
+      "total_api_cost_usd": 0.0
+    },
+    "adco_h1_edit_fidelity": {
+      "runs": 12,
+      "pass_count": 7,
+      "pass_rate": 0.5833,
+      "code_pass_count": 7,
+      "code_pass_rate": 0.7778,
+      "trace_pass_count": 0,
+      "mean_trace_recall": 0.3333,
+      "existing_target_t3_count": 6,
+      "existing_target_t3_rate": 0.8571,
+      "budget_compliance": 1.0,
+      "mean_context_tokens": 669.5,
+      "mean_reduction_pct": 55.02,
+      "mean_gold_recall": 0.693,
+      "mean_gold_f1": 0.3534,
+      "mean_dep_v1_1": 0.2878,
+      "mean_dep_callable": 0.2825,
+      "mean_retrieval_ms": 686.81,
+      "mean_llm_ms": 4919.9,
+      "mean_input_tokens": 883.2,
+      "mean_output_tokens": 83.1,
+      "total_api_cost_usd": 0.0
+    },
+    "adco_h2_callable_anchor": {
+      "runs": 12,
+      "pass_count": 5,
+      "pass_rate": 0.4167,
+      "code_pass_count": 5,
+      "code_pass_rate": 0.5556,
+      "trace_pass_count": 0,
+      "mean_trace_recall": 0.3333,
+      "existing_target_t3_count": 4,
+      "existing_target_t3_rate": 0.5714,
+      "budget_compliance": 1.0,
+      "mean_context_tokens": 668.1,
+      "mean_reduction_pct": 55.24,
+      "mean_gold_recall": 0.7417,
+      "mean_gold_f1": 0.3435,
+      "mean_dep_v1_1": 0.3163,
+      "mean_dep_callable": 0.4917,
+      "mean_retrieval_ms": 843.18,
+      "mean_llm_ms": 4490.0,
+      "mean_input_tokens": 877.0,
+      "mean_output_tokens": 73.9,
+      "total_api_cost_usd": 0.0
+    },
+    "adco_h3_v1_2_candidate": {
+      "runs": 12,
+      "pass_count": 7,
+      "pass_rate": 0.5833,
+      "code_pass_count": 7,
+      "code_pass_rate": 0.7778,
+      "trace_pass_count": 0,
+      "mean_trace_recall": 0.3333,
+      "existing_target_t3_count": 6,
+      "existing_target_t3_rate": 0.8571,
+      "budget_compliance": 1.0,
+      "mean_context_tokens": 667.0,
+      "mean_reduction_pct": 55.4,
+      "mean_gold_recall": 0.7694,
+      "mean_gold_f1": 0.4032,
+      "mean_dep_v1_1": 0.3064,
+      "mean_dep_callable": 0.5143,
+      "mean_retrieval_ms": 626.69,
+      "mean_llm_ms": 4790.6,
+      "mean_input_tokens": 879.1,
+      "mean_output_tokens": 88.8,
+      "total_api_cost_usd": 0.0
+    }
+  },
+  "by_category_and_arm": {
+    "bug_fix": {
+      "bm25_flat": {
+        "n": 3,
+        "pass_count": 3,
+        "pass_rate": 1.0,
+        "mean_gold_recall": 0.5,
+        "mean_dep_v1_1": 0.188,
+        "mean_dep_callable": 0.2667
+      },
+      "adco_v1_1": {
+        "n": 3,
+        "pass_count": 0,
+        "pass_rate": 0.0,
+        "mean_gold_recall": 0.6111,
+        "mean_dep_v1_1": 1.0,
+        "mean_dep_callable": 0.6667
+      },
+      "adco_h1_edit_fidelity": {
+        "n": 3,
+        "pass_count": 3,
+        "pass_rate": 1.0,
+        "mean_gold_recall": 0.6111,
+        "mean_dep_v1_1": 0.0976,
+        "mean_dep_callable": 0.0976
+      },
+      "adco_h2_callable_anchor": {
+        "n": 3,
+        "pass_count": 1,
+        "pass_rate": 0.3333,
+        "mean_gold_recall": 0.7778,
+        "mean_dep_v1_1": 0.4365,
+        "mean_dep_callable": 0.4445
+      },
+      "adco_h3_v1_2_candidate": {
+        "n": 3,
+        "pass_count": 3,
+        "pass_rate": 1.0,
+        "mean_gold_recall": 0.7778,
+        "mean_dep_v1_1": 0.2636,
+        "mean_dep_callable": 0.2741
+      }
+    },
+    "feature": {
+      "bm25_flat": {
+        "n": 3,
+        "pass_count": 3,
+        "pass_rate": 1.0,
+        "mean_gold_recall": 0.7778,
+        "mean_dep_v1_1": 0.2619,
+        "mean_dep_callable": 0.4944
+      },
+      "adco_v1_1": {
+        "n": 3,
+        "pass_count": 3,
+        "pass_rate": 1.0,
+        "mean_gold_recall": 0.7778,
+        "mean_dep_v1_1": 1.0,
+        "mean_dep_callable": 0.8889
+      },
+      "adco_h1_edit_fidelity": {
+        "n": 3,
+        "pass_count": 2,
+        "pass_rate": 0.6667,
+        "mean_gold_recall": 0.9444,
+        "mean_dep_v1_1": 0.463,
+        "mean_dep_callable": 0.4491
+      },
+      "adco_h2_callable_anchor": {
+        "n": 3,
+        "pass_count": 2,
+        "pass_rate": 0.6667,
+        "mean_gold_recall": 0.7778,
+        "mean_dep_v1_1": 0.4667,
+        "mean_dep_callable": 0.6111
+      },
+      "adco_h3_v1_2_candidate": {
+        "n": 3,
+        "pass_count": 2,
+        "pass_rate": 0.6667,
+        "mean_gold_recall": 0.8889,
+        "mean_dep_v1_1": 0.4702,
+        "mean_dep_callable": 0.6444
+      }
+    },
+    "refactor": {
+      "bm25_flat": {
+        "n": 3,
+        "pass_count": 2,
+        "pass_rate": 0.6667,
+        "mean_gold_recall": 1.0,
+        "mean_dep_v1_1": 0.494,
+        "mean_dep_callable": 0.7111
+      },
+      "adco_v1_1": {
+        "n": 3,
+        "pass_count": 1,
+        "pass_rate": 0.3333,
+        "mean_gold_recall": 0.7222,
+        "mean_dep_v1_1": 1.0,
+        "mean_dep_callable": 0.7667
+      },
+      "adco_h1_edit_fidelity": {
+        "n": 3,
+        "pass_count": 2,
+        "pass_rate": 0.6667,
+        "mean_gold_recall": 0.8889,
+        "mean_dep_v1_1": 0.5905,
+        "mean_dep_callable": 0.5833
+      },
+      "adco_h2_callable_anchor": {
+        "n": 3,
+        "pass_count": 2,
+        "pass_rate": 0.6667,
+        "mean_gold_recall": 1.0,
+        "mean_dep_v1_1": 0.3619,
+        "mean_dep_callable": 0.5778
+      },
+      "adco_h3_v1_2_candidate": {
+        "n": 3,
+        "pass_count": 2,
+        "pass_rate": 0.6667,
+        "mean_gold_recall": 1.0,
+        "mean_dep_v1_1": 0.4917,
+        "mean_dep_callable": 0.8056
+      }
+    },
+    "dependency_tracing": {
+      "bm25_flat": {
+        "n": 3,
+        "pass_count": 1,
+        "pass_rate": 0.3333,
+        "mean_gold_recall": 0.2611,
+        "mean_dep_v1_1": 0.2333,
+        "mean_dep_callable": 0.35
+      },
+      "adco_v1_1": {
+        "n": 3,
+        "pass_count": 0,
+        "pass_rate": 0.0,
+        "mean_gold_recall": 0.3278,
+        "mean_dep_v1_1": 1.0,
+        "mean_dep_callable": 1.0
+      },
+      "adco_h1_edit_fidelity": {
+        "n": 3,
+        "pass_count": 0,
+        "pass_rate": 0.0,
+        "mean_gold_recall": 0.3278,
+        "mean_dep_v1_1": 0.0,
+        "mean_dep_callable": 0.0
+      },
+      "adco_h2_callable_anchor": {
+        "n": 3,
+        "pass_count": 0,
+        "pass_rate": 0.0,
+        "mean_gold_recall": 0.4111,
+        "mean_dep_v1_1": 0.0,
+        "mean_dep_callable": 0.3333
+      },
+      "adco_h3_v1_2_candidate": {
+        "n": 3,
+        "pass_count": 0,
+        "pass_rate": 0.0,
+        "mean_gold_recall": 0.4111,
+        "mean_dep_v1_1": 0.0,
+        "mean_dep_callable": 0.3333
+      }
+    }
+  },
+  "paired_comparisons": {
+    "adco_h3_v1_2_candidate_vs_adco_v1_1": {
+      "all12_pass_mcnemar": {
+        "both_pass": 3,
+        "a_only_wins": 4,
+        "b_only_wins": 1,
+        "both_fail": 4,
+        "discordant": 5,
+        "mcnemar_exact_p": 0.375
+      },
+      "code9_pass_mcnemar": {
+        "both_pass": 3,
+        "a_only_wins": 4,
+        "b_only_wins": 1,
+        "both_fail": 1,
+        "discordant": 5,
+        "mcnemar_exact_p": 0.375
+      },
+      "all12_dep_v1_1_wilcoxon_p": 0.00049,
+      "all12_dep_callable_wilcoxon_p": 0.0957,
+      "all12_gold_recall_wilcoxon_p": 0.0625
+    },
+    "adco_h1_edit_fidelity_vs_adco_v1_1": {
+      "all12_pass_mcnemar": {
+        "both_pass": 3,
+        "a_only_wins": 4,
+        "b_only_wins": 1,
+        "both_fail": 4,
+        "discordant": 5,
+        "mcnemar_exact_p": 0.375
+      },
+      "code9_pass_mcnemar": {
+        "both_pass": 3,
+        "a_only_wins": 4,
+        "b_only_wins": 1,
+        "both_fail": 1,
+        "discordant": 5,
+        "mcnemar_exact_p": 0.375
+      },
+      "all12_dep_v1_1_wilcoxon_p": 0.00049,
+      "all12_dep_callable_wilcoxon_p": 0.00391,
+      "all12_gold_recall_wilcoxon_p": 0.3125
+    },
+    "adco_h2_callable_anchor_vs_adco_v1_1": {
+      "all12_pass_mcnemar": {
+        "both_pass": 3,
+        "a_only_wins": 2,
+        "b_only_wins": 1,
+        "both_fail": 6,
+        "discordant": 3,
+        "mcnemar_exact_p": 1.0
+      },
+      "code9_pass_mcnemar": {
+        "both_pass": 3,
+        "a_only_wins": 2,
+        "b_only_wins": 1,
+        "both_fail": 3,
+        "discordant": 3,
+        "mcnemar_exact_p": 1.0
+      },
+      "all12_dep_v1_1_wilcoxon_p": 0.00049,
+      "all12_dep_callable_wilcoxon_p": 0.06055,
+      "all12_gold_recall_wilcoxon_p": 0.125
+    },
+    "adco_h3_v1_2_candidate_vs_bm25_flat": {
+      "all12_pass_mcnemar": {
+        "both_pass": 7,
+        "a_only_wins": 0,
+        "b_only_wins": 2,
+        "both_fail": 3,
+        "discordant": 2,
+        "mcnemar_exact_p": 0.5
+      },
+      "code9_pass_mcnemar": {
+        "both_pass": 7,
+        "a_only_wins": 0,
+        "b_only_wins": 1,
+        "both_fail": 1,
+        "discordant": 1,
+        "mcnemar_exact_p": 1.0
+      },
+      "all12_dep_v1_1_wilcoxon_p": 0.68164,
+      "all12_dep_callable_wilcoxon_p": 0.57715,
+      "all12_gold_recall_wilcoxon_p": 0.0625
+    },
+    "bm25_flat_vs_adco_v1_1": {
+      "all12_pass_mcnemar": {
+        "both_pass": 4,
+        "a_only_wins": 5,
+        "b_only_wins": 0,
+        "both_fail": 3,
+        "discordant": 5,
+        "mcnemar_exact_p": 0.0625
+      },
+      "code9_pass_mcnemar": {
+        "both_pass": 4,
+        "a_only_wins": 4,
+        "b_only_wins": 0,
+        "both_fail": 1,
+        "discordant": 4,
+        "mcnemar_exact_p": 0.125
+      },
+      "all12_dep_v1_1_wilcoxon_p": 0.00049,
+      "all12_dep_callable_wilcoxon_p": 0.02246,
+      "all12_gold_recall_wilcoxon_p": 0.75
+    }
+  },
+  "per_task_matrix": [
+    {
+      "task_id": "bug_01_graphlox_objective",
+      "category": "bug_fix",
+      "repo": "graphlox_repo",
+      "budget": 1000,
+      "bm25_flat": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 0.5,
+        "dep11": 0.1875,
+        "depC": 0.2,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_v1_1": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.5,
+        "dep11": 1.0,
+        "depC": 0.0,
+        "trace_r": null,
+        "note": "pytest_failed(2p/1f)"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 0.5,
+        "dep11": 0.1818,
+        "depC": 0.1818,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.6667,
+        "depC": 0.6667,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.6,
+        "depC": 0.6,
+        "trace_r": null,
+        "note": "pytest_passed"
+      }
+    },
+    {
+      "task_id": "bug_02_taskflow_retry",
+      "category": "bug_fix",
+      "repo": "taskflow_repo",
+      "budget": 600,
+      "bm25_flat": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 0.3333,
+        "dep11": 0.0909,
+        "depC": 0.1,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_v1_1": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.3333,
+        "dep11": 1.0,
+        "depC": 1.0,
+        "trace_r": null,
+        "note": "pytest_failed(1p/1f)"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 0.3333,
+        "dep11": 0.1111,
+        "depC": 0.1111,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.3333,
+        "dep11": 0.1429,
+        "depC": 0.1667,
+        "trace_r": null,
+        "note": "pytest_failed(1p/1f)"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 0.3333,
+        "dep11": 0.1,
+        "depC": 0.1111,
+        "trace_r": null,
+        "note": "pytest_passed"
+      }
+    },
+    {
+      "task_id": "bug_03_inventory_reserve",
+      "category": "bug_fix",
+      "repo": "inventory_repo",
+      "budget": 700,
+      "bm25_flat": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 0.6667,
+        "dep11": 0.2857,
+        "depC": 0.5,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_v1_1": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 1.0,
+        "dep11": 1.0,
+        "depC": 1.0,
+        "trace_r": null,
+        "note": "pytest_failed(0p/2f)"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.0,
+        "depC": 0.0,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 1.0,
+        "dep11": 0.5,
+        "depC": 0.5,
+        "trace_r": null,
+        "note": "pytest_failed(0p/2f)"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.0909,
+        "depC": 0.1111,
+        "trace_r": null,
+        "note": "pytest_passed"
+      }
+    },
+    {
+      "task_id": "feat_01_billing_tax_total",
+      "category": "feature",
+      "repo": "billing_demo",
+      "budget": 600,
+      "bm25_flat": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 1.0,
+        "dep11": 0.3333,
+        "depC": 0.75,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_v1_1": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 1.0,
+        "dep11": 1.0,
+        "depC": 1.0,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 1.0,
+        "dep11": 0.5,
+        "depC": 0.5556,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 1.0,
+        "dep11": 0.6667,
+        "depC": 1.0,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 1.0,
+        "dep11": 0.625,
+        "depC": 0.8333,
+        "trace_r": null,
+        "note": "pytest_passed"
+      }
+    },
+    {
+      "task_id": "feat_02_taskflow_failed_ids",
+      "category": "feature",
+      "repo": "taskflow_repo",
+      "budget": 600,
+      "bm25_flat": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 0.6667,
+        "dep11": 0.2857,
+        "depC": 0.4,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_v1_1": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 0.6667,
+        "dep11": 1.0,
+        "depC": 0.6667,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 1.0,
+        "dep11": 0.6667,
+        "depC": 0.6667,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 0.6667,
+        "dep11": 0.3333,
+        "depC": 0.3333,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 1.0,
+        "dep11": 0.5,
+        "depC": 0.6,
+        "trace_r": null,
+        "note": "pytest_passed"
+      }
+    },
+    {
+      "task_id": "feat_03_inventory_process_order",
+      "category": "feature",
+      "repo": "inventory_repo",
+      "budget": 800,
+      "bm25_flat": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 0.6667,
+        "dep11": 0.1667,
+        "depC": 0.3333,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_v1_1": {
+        "pass": true,
+        "tgt_tier": 2,
+        "gold_r": 0.6667,
+        "dep11": 1.0,
+        "depC": 1.0,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": false,
+        "tgt_tier": 3,
+        "gold_r": 0.8333,
+        "dep11": 0.2222,
+        "depC": 0.125,
+        "trace_r": null,
+        "note": "pytest_failed(2p/1f)"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": false,
+        "tgt_tier": 3,
+        "gold_r": 0.6667,
+        "dep11": 0.4,
+        "depC": 0.5,
+        "trace_r": null,
+        "note": "pytest_failed(2p/1f)"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": false,
+        "tgt_tier": 3,
+        "gold_r": 0.6667,
+        "dep11": 0.2857,
+        "depC": 0.5,
+        "trace_r": null,
+        "note": "pytest_failed(2p/1f)"
+      }
+    },
+    {
+      "task_id": "ref_01_billing_discount_guard",
+      "category": "refactor",
+      "repo": "billing_demo",
+      "budget": 550,
+      "bm25_flat": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.625,
+        "depC": 1.0,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_v1_1": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 1.0,
+        "depC": 0.8,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 0.6667,
+        "dep11": 0.5714,
+        "depC": 0.5,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 1.0,
+        "dep11": 0.4,
+        "depC": 0.6667,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 1.0,
+        "dep11": 0.6,
+        "depC": 1.0,
+        "trace_r": null,
+        "note": "pytest_passed"
+      }
+    },
+    {
+      "task_id": "ref_02_taskflow_backoff_guard",
+      "category": "refactor",
+      "repo": "taskflow_repo",
+      "budget": 550,
+      "bm25_flat": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.2857,
+        "depC": 0.3333,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_v1_1": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.5,
+        "dep11": 1.0,
+        "depC": 1.0,
+        "trace_r": null,
+        "note": "pytest_failed(1p/1f)"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": true,
+        "tgt_tier": 0,
+        "gold_r": 1.0,
+        "dep11": 0.6,
+        "depC": 0.75,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.4,
+        "depC": 0.4,
+        "trace_r": null,
+        "note": "pytest_passed"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.5,
+        "depC": 0.6667,
+        "trace_r": null,
+        "note": "pytest_passed"
+      }
+    },
+    {
+      "task_id": "ref_03_sample_auth_verify",
+      "category": "refactor",
+      "repo": "sample_repo",
+      "budget": 550,
+      "bm25_flat": {
+        "pass": false,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.5714,
+        "depC": 0.8,
+        "trace_r": null,
+        "note": "pytest_failed(0p/1f)"
+      },
+      "adco_v1_1": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.6667,
+        "dep11": 1.0,
+        "depC": 0.5,
+        "trace_r": null,
+        "note": "pytest_failed(0p/1f)"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": false,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.6,
+        "depC": 0.5,
+        "trace_r": null,
+        "note": "pytest_failed(0p/1f)"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": false,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.2857,
+        "depC": 0.6667,
+        "trace_r": null,
+        "note": "pytest_failed(0p/1f)"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": false,
+        "tgt_tier": 3,
+        "gold_r": 1.0,
+        "dep11": 0.375,
+        "depC": 0.75,
+        "trace_r": null,
+        "note": "pytest_failed(0p/1f)"
+      }
+    },
+    {
+      "task_id": "trace_01_graphlox_bundles",
+      "category": "dependency_tracing",
+      "repo": "graphlox_repo",
+      "budget": 1000,
+      "bm25_flat": {
+        "pass": true,
+        "tgt_tier": 3,
+        "gold_r": 0.25,
+        "dep11": 0.0,
+        "depC": 0.0,
+        "trace_r": 1.0,
+        "note": "trace_recall=1.0"
+      },
+      "adco_v1_1": {
+        "pass": false,
+        "tgt_tier": 0,
+        "gold_r": 0.25,
+        "dep11": 1.0,
+        "depC": 1.0,
+        "trace_r": 0.25,
+        "note": "trace_recall=0.25"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.25,
+        "dep11": 0.0,
+        "depC": 0.0,
+        "trace_r": 0.5,
+        "note": "trace_recall=0.5"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": false,
+        "tgt_tier": 0,
+        "gold_r": 0.5,
+        "dep11": 0.0,
+        "depC": 1.0,
+        "trace_r": 0.5,
+        "note": "trace_recall=0.5"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": false,
+        "tgt_tier": 0,
+        "gold_r": 0.5,
+        "dep11": 0.0,
+        "depC": 1.0,
+        "trace_r": 0.5,
+        "note": "trace_recall=0.5"
+      }
+    },
+    {
+      "task_id": "trace_02_taskflow_runner",
+      "category": "dependency_tracing",
+      "repo": "taskflow_repo",
+      "budget": 700,
+      "bm25_flat": {
+        "pass": false,
+        "tgt_tier": 3,
+        "gold_r": 0.2,
+        "dep11": 0.2,
+        "depC": 0.25,
+        "trace_r": 0.0,
+        "note": "trace_recall=0.0"
+      },
+      "adco_v1_1": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.4,
+        "dep11": 1.0,
+        "depC": 1.0,
+        "trace_r": 0.5,
+        "note": "trace_recall=0.5"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.4,
+        "dep11": 0.0,
+        "depC": 0.0,
+        "trace_r": 0.5,
+        "note": "trace_recall=0.5"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.4,
+        "dep11": 0.0,
+        "depC": 0.0,
+        "trace_r": 0.5,
+        "note": "trace_recall=0.5"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.4,
+        "dep11": 0.0,
+        "depC": 0.0,
+        "trace_r": 0.5,
+        "note": "trace_recall=0.5"
+      }
+    },
+    {
+      "task_id": "trace_03_inventory_order",
+      "category": "dependency_tracing",
+      "repo": "inventory_repo",
+      "budget": 800,
+      "bm25_flat": {
+        "pass": false,
+        "tgt_tier": 3,
+        "gold_r": 0.3333,
+        "dep11": 0.5,
+        "depC": 0.8,
+        "trace_r": 0.0,
+        "note": "trace_recall=0.0"
+      },
+      "adco_v1_1": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.3333,
+        "dep11": 1.0,
+        "depC": 1.0,
+        "trace_r": 0.4,
+        "note": "trace_recall=0.4"
+      },
+      "adco_h1_edit_fidelity": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.3333,
+        "dep11": 0.0,
+        "depC": 0.0,
+        "trace_r": 0.0,
+        "note": "trace_recall=0.0"
+      },
+      "adco_h2_callable_anchor": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.3333,
+        "dep11": 0.0,
+        "depC": 0.0,
+        "trace_r": 0.0,
+        "note": "trace_recall=0.0"
+      },
+      "adco_h3_v1_2_candidate": {
+        "pass": false,
+        "tgt_tier": 2,
+        "gold_r": 0.3333,
+        "dep11": 0.0,
+        "depC": 0.0,
+        "trace_r": 0.0,
+        "note": "trace_recall=0.0"
+      }
+    }
+  ]
+}

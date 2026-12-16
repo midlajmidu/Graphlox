@@ -1,0 +1,13 @@
+diff --git a/billing/pricing.py b/billing/pricing.py
+index 514a4f0..771ea3a 100644
+--- a/billing/pricing.py
++++ b/billing/pricing.py
+@@ -5,7 +5,7 @@ from billing.rules import clamp_rate
+ def apply_discount(amount: float, rate: float) -> float:
+     """Apply percentage discount (BUG: adds instead of subtracts)."""
+     eff = clamp_rate(rate)
+-    return amount * (1.0 + eff)
++    return amount * (1.0 - eff)
+ 
+ def compute_tax(amount: float, tax_rate: float) -> float:
+     """Compute tax amount (BUG: missing clamp_rate negative validation)."""

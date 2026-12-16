@@ -48,6 +48,10 @@ Thumbs.db
 # Datasets & large experimental outputs
 experiments/datasets/*/
 !experiments/datasets/README.md
+!experiments/datasets/repos/
+experiments/datasets/repos/*/
+!experiments/datasets/repos/inventory_repo/
+!experiments/datasets/repos/taskflow_repo/
 experiments/results/*/
 !experiments/results/README.md
 *.jsonl

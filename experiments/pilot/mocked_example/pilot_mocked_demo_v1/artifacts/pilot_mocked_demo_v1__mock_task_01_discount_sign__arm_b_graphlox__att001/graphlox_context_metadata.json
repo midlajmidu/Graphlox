@@ -1,0 +1,66 @@
+{
+  "algorithm_version": "adco_v1_2_1",
+  "assembly_mode": "fresh_render",
+  "budget_compliant": true,
+  "initial_context_token_source": "local_tokenizer_estimate",
+  "initial_context_tokens": 253,
+  "omitted_dependency_count": 0,
+  "rendered_context_sha256": "2cdc3b512bc6c08a8377508d2ef3f23ec687523214b8b0a298e898a14591c71c",
+  "retrieval_latency_ms": 10.798,
+  "selected_files": [
+    "billing/pricing.py",
+    "billing/rules.py"
+  ],
+  "selected_nodes": [
+    "sym_205337bbf015624a",
+    "sym_5ee2290832a9405c",
+    "sym_7037d99643a67465"
+  ],
+  "selected_spans": [
+    {
+      "end_line": 8,
+      "qualified_name": "billing.pricing.apply_discount",
+      "relative_path": "billing/pricing.py",
+      "selection_provenance": "seed",
+      "source_hash": "86b65f022f0bce033dc4d8c9e480f4b72b56b4b31fbc55929994ee8ca6902362",
+      "start_line": 5,
+      "symbol_id": "sym_7037d99643a67465",
+      "symbol_name": "apply_discount",
+      "symbol_type": "function",
+      "tier": 3
+    },
+    {
+      "end_line": 12,
+      "qualified_name": "billing.pricing.compute_tax",
+      "relative_path": "billing/pricing.py",
+      "selection_provenance": "seed",
+      "source_hash": "86b65f022f0bce033dc4d8c9e480f4b72b56b4b31fbc55929994ee8ca6902362",
+      "start_line": 10,
+      "symbol_id": "sym_5ee2290832a9405c",
+      "symbol_name": "compute_tax",
+      "symbol_type": "function",
+      "tier": 3
+    },
+    {
+      "end_line": 7,
+      "qualified_name": "billing.rules.clamp_rate",
+      "relative_path": "billing/rules.py",
+      "selection_provenance": "seed",
+      "source_hash": "d8ce8308ff69711e9f3158693e13d1913efd5e799c896e755fda2165c1429895",
+      "start_line": 3,
+      "symbol_id": "sym_205337bbf015624a",
+      "symbol_name": "clamp_rate",
+      "symbol_type": "function",
+      "tier": 3
+    }
+  ],
+  "selected_tiers": {
+    "sym_205337bbf015624a": 3,
+    "sym_5ee2290832a9405c": 3,
+    "sym_7037d99643a67465": 3
+  },
+  "solver_regime": "strict",
+  "tier2_complete_ratio": 1.0,
+  "token_budget": 1200,
+  "tokenizer_id": "tiktoken:0.14.0:cl100k_base"
+}

@@ -1,0 +1,1172 @@
+{
+  "tasks": [
+    {
+      "task_id": "graphlox_T1_expansion_damping",
+      "repo_name": "graphlox_repo",
+      "budget": 1000,
+      "working_budget": 960,
+      "target_symbol": "soft_degree_damping",
+      "target_file": "src/graphlox/intelligence/expansion.py",
+      "live_outcomes": {
+        "bm25_flat_pass": true,
+        "adco_fresh_pass": true,
+        "adco_two_zone_pass": true,
+        "naive_pass": true
+      },
+      "candidate_intelligence": {
+        "total_requirements": 22,
+        "total_candidates": 86,
+        "target_in_candidates": true,
+        "target_candidate_rank": 2,
+        "target_is_seed": true,
+        "target_lexical_rel": 0.7808,
+        "target_ppr_dep": 0.4433,
+        "target_req_matches": 7,
+        "top_5_seeds_by_u_t3": [
+          [
+            "src.graphlox.intelligence.expansion",
+            "module",
+            0.86075,
+            0.7215,
+            1.0,
+            false
+          ],
+          [
+            "src.graphlox.intelligence.expansion.soft_degree_damping",
+            "function",
+            0.61203,
+            0.7808,
+            0.4433,
+            true
+          ],
+          [
+            "src.graphlox.intelligence.expansion.expand_dependencies",
+            "function",
+            0.53652,
+            0.6335,
+            0.4396,
+            false
+          ],
+          [
+            "src.graphlox.intelligence.expansion.edge_weight_for_task",
+            "function",
+            0.50293,
+            0.6356,
+            0.3703,
+            false
+          ],
+          [
+            "src.graphlox.intelligence.expansion.CONFIDENCE_WEIGHTS",
+            "variable",
+            0.38864,
+            0.5514,
+            0.2259,
+            false
+          ]
+        ]
+      },
+      "selected_target_tier": {
+        "adco_v1_1": 2,
+        "bm25_flat": 3,
+        "adco_selected_tier3_symbols": [
+          "src.graphlox.intelligence.requirements.import:import math",
+          "src.graphlox.intelligence.lexical.import:import math"
+        ],
+        "adco_tier_counts": {
+          "T1": 2,
+          "T2": 19,
+          "T3": 2
+        },
+        "bm25_tier_counts": {
+          "T1": 0,
+          "T2": 0,
+          "T3": 9
+        }
+      },
+      "target_economics": {
+        "t1_tokens": 45,
+        "t2_tokens": 40,
+        "t3_standalone_tokens": 112,
+        "t3_full_bundle_tokens": 742,
+        "mandatory_dep_overhead_tokens": 630,
+        "t2_to_t3_bundle_delta_tokens": 702,
+        "mandatory_dep_count": 1,
+        "mandatory_deps": [
+          {
+            "symbol_id": "sym_fd9af604e4df44f1",
+            "name": "src.graphlox.intelligence.expansion",
+            "symbol_type": "module",
+            "file": "src/graphlox/intelligence/expansion.py",
+            "tier2_tokens": 593,
+            "in_candidates": true,
+            "node_util_t2": 0.47342
+          }
+        ],
+        "degraded_bundle_feasible": true,
+        "degraded_bundle_degraded": false,
+        "degraded_bundle_tokens": 742,
+        "gain_t1": 0.22476,
+        "gain_t2": 0.61809,
+        "gain_t3_standalone": 1.1238,
+        "gain_t3_bundle": 1.59721,
+        "gain_t2_to_t3_bundle": 0.97912,
+        "density_t1": 0.004995,
+        "density_t2": 0.015452,
+        "density_t3_standalone": 0.010034,
+        "density_t3_bundle": 0.002153,
+        "density_t2_to_t3_bundle": 0.001395
+      },
+      "adco_optimizer_meta": {
+        "objective_value": 4.1825,
+        "selected_count": 23,
+        "omitted_dependency_count": 118,
+        "stopping_reason": "budget_exhausted"
+      },
+      "top_10_competing_ops_from_empty": [
+        {
+          "symbol": "src.graphlox.intelligence.expansion.soft_degree_damping",
+          "symbol_type": "function",
+          "file": "src/graphlox/intelligence/expansion.py",
+          "tier": 2,
+          "gain": 0.61809,
+          "cost": 40,
+          "density": 0.015452,
+          "is_target": true
+        },
+        {
+          "symbol": "src.graphlox.intelligence.expansion.import:import math",
+          "symbol_type": "import",
+          "file": "src/graphlox/intelligence/expansion.py",
+          "tier": 2,
+          "gain": 0.4315,
+          "cost": 28,
+          "density": 0.015411,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.intelligence",
+          "symbol_type": "module",
+          "file": "src/graphlox/intelligence/__init__.py",
+          "tier": 2,
+          "gain": 0.33037,
+          "cost": 29,
+          "density": 0.011392,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.intelligence",
+          "symbol_type": "module",
+          "file": "src/graphlox/intelligence/__init__.py",
+          "tier": 3,
+          "gain": 0.33037,
+          "cost": 29,
+          "density": 0.011392,
+          "bundle_size": 1,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.intelligence.expansion.ExpandedNeighbor.priority",
+          "symbol_type": "attribute",
+          "file": "src/graphlox/intelligence/expansion.py",
+          "tier": 2,
+          "gain": 0.31839,
+          "cost": 29,
+          "density": 0.010979,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.intelligence.expansion.TaskKind",
+          "symbol_type": "class",
+          "file": "src/graphlox/intelligence/expansion.py",
+          "tier": 2,
+          "gain": 0.34843,
+          "cost": 32,
+          "density": 0.010889,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.intelligence.expansion.ExpandedNeighbor.confidence",
+          "symbol_type": "attribute",
+          "file": "src/graphlox/intelligence/expansion.py",
+          "tier": 2,
+          "gain": 0.31883,
+          "cost": 30,
+          "density": 0.010628,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.intelligence.expansion.ExpandedNeighbor.hop",
+          "symbol_type": "attribute",
+          "file": "src/graphlox/intelligence/expansion.py",
+          "tier": 2,
+          "gain": 0.3184,
+          "cost": 30,
+          "density": 0.010613,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.intelligence.expansion.ExpandedNeighbor.symbol_id",
+          "symbol_type": "attribute",
+          "file": "src/graphlox/intelligence/expansion.py",
+          "tier": 2,
+          "gain": 0.31751,
+          "cost": 31,
+          "density": 0.010242,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.intelligence.expansion.ExpandedNeighbor.resolution_status",
+          "symbol_type": "attribute",
+          "file": "src/graphlox/intelligence/expansion.py",
+          "tier": 2,
+          "gain": 0.31649,
+          "cost": 32,
+          "density": 0.00989,
+          "is_target": false
+        }
+      ]
+    },
+    {
+      "task_id": "graphlox_T2_objective_utility",
+      "repo_name": "graphlox_repo",
+      "budget": 1000,
+      "working_budget": 960,
+      "target_symbol": "ADCOObjectiveEvaluator.node_utility",
+      "target_file": "src/graphlox/optimization/objective.py",
+      "live_outcomes": {
+        "bm25_flat_pass": true,
+        "adco_fresh_pass": false,
+        "adco_two_zone_pass": false,
+        "naive_pass": false
+      },
+      "candidate_intelligence": {
+        "total_requirements": 23,
+        "total_candidates": 100,
+        "target_in_candidates": true,
+        "target_candidate_rank": 2,
+        "target_is_seed": true,
+        "target_lexical_rel": 0.7487,
+        "target_ppr_dep": 0.3083,
+        "target_req_matches": 5,
+        "top_5_seeds_by_u_t3": [
+          [
+            "src.graphlox.optimization.objective.ADCOObjectiveEvaluator",
+            "class",
+            0.80935,
+            0.6187,
+            1.0,
+            false
+          ],
+          [
+            "src.graphlox.optimization.objective.ADCOObjectiveEvaluator.node_utility",
+            "method",
+            0.5285,
+            0.7487,
+            0.3083,
+            true
+          ],
+          [
+            "src.graphlox.optimization.objective.ADCOObjectiveEvaluator.evaluate",
+            "method",
+            0.48242,
+            0.5547,
+            0.4102,
+            false
+          ],
+          [
+            "src.graphlox.optimization.config.ADCOConfig.w_dep",
+            "attribute",
+            0.46611,
+            0.7364,
+            0.1958,
+            false
+          ],
+          [
+            "src.graphlox.optimization.config.ADCOConfig.w_rel",
+            "attribute",
+            0.45449,
+            0.7176,
+            0.1913,
+            false
+          ]
+        ]
+      },
+      "selected_target_tier": {
+        "adco_v1_1": 2,
+        "bm25_flat": 3,
+        "adco_selected_tier3_symbols": [
+          "src.graphlox.optimization.objective.import:from graphlox.intelligence.candidates import CandidateFeatureRecord",
+          "src.graphlox.optimization.objective.import:from graphlox.optimization.config import ADCOConfig",
+          "src.graphlox.optimization.objective.import:from collections.abc import Mapping",
+          "src.graphlox.optimization.objective.import:from graphlox.models import Candidate, ContextTier"
+        ],
+        "adco_tier_counts": {
+          "T1": 0,
+          "T2": 12,
+          "T3": 4
+        },
+        "bm25_tier_counts": {
+          "T1": 0,
+          "T2": 0,
+          "T3": 12
+        }
+      },
+      "target_economics": {
+        "t1_tokens": 56,
+        "t2_tokens": 58,
+        "t3_standalone_tokens": 187,
+        "t3_full_bundle_tokens": 470,
+        "mandatory_dep_overhead_tokens": 283,
+        "t2_to_t3_bundle_delta_tokens": 412,
+        "mandatory_dep_count": 1,
+        "mandatory_deps": [
+          {
+            "symbol_id": "sym_fc0cf0e9f2ab6a68",
+            "name": "src.graphlox.optimization.objective.ADCOObjectiveEvaluator",
+            "symbol_type": "class",
+            "file": "src/graphlox/optimization/objective.py",
+            "tier2_tokens": 246,
+            "in_candidates": true,
+            "node_util_t2": 0.44514
+          }
+        ],
+        "degraded_bundle_feasible": true,
+        "degraded_bundle_degraded": false,
+        "degraded_bundle_tokens": 470,
+        "gain_t1": 0.1797,
+        "gain_t2": 0.49417,
+        "gain_t3_standalone": 0.8985,
+        "gain_t3_bundle": 1.34364,
+        "gain_t2_to_t3_bundle": 0.84947,
+        "density_t1": 0.003209,
+        "density_t2": 0.00852,
+        "density_t3_standalone": 0.004805,
+        "density_t3_bundle": 0.002859,
+        "density_t2_to_t3_bundle": 0.002062
+      },
+      "adco_optimizer_meta": {
+        "objective_value": 4.12613,
+        "selected_count": 16,
+        "omitted_dependency_count": 266,
+        "stopping_reason": "budget_exhausted"
+      },
+      "top_10_competing_ops_from_empty": [
+        {
+          "symbol": "src.graphlox.optimization.config.ADCOConfig.w_dep",
+          "symbol_type": "attribute",
+          "file": "src/graphlox/optimization/config.py",
+          "tier": 2,
+          "gain": 0.33061,
+          "cost": 36,
+          "density": 0.009184,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.optimization.config.ADCOConfig.w_rel",
+          "symbol_type": "attribute",
+          "file": "src/graphlox/optimization/config.py",
+          "tier": 2,
+          "gain": 0.32422,
+          "cost": 36,
+          "density": 0.009006,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.optimization.objective.ADCOObjectiveEvaluator.node_utility",
+          "symbol_type": "method",
+          "file": "src/graphlox/optimization/objective.py",
+          "tier": 2,
+          "gain": 0.49417,
+          "cost": 58,
+          "density": 0.00852,
+          "is_target": true
+        },
+        {
+          "symbol": "src.graphlox.models.candidate.Candidate.confidence_score",
+          "symbol_type": "attribute",
+          "file": "src/graphlox/models/candidate.py",
+          "tier": 2,
+          "gain": 0.27746,
+          "cost": 34,
+          "density": 0.008161,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.models.candidate.Candidate.freshness_score",
+          "symbol_type": "attribute",
+          "file": "src/graphlox/models/candidate.py",
+          "tier": 2,
+          "gain": 0.27624,
+          "cost": 36,
+          "density": 0.007673,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.optimization.objective.ADCOObjectiveEvaluator.evaluate",
+          "symbol_type": "method",
+          "file": "src/graphlox/optimization/objective.py",
+          "tier": 2,
+          "gain": 0.38633,
+          "cost": 52,
+          "density": 0.007429,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.optimization.objective.ADCOObjectiveEvaluator.config",
+          "symbol_type": "method",
+          "file": "src/graphlox/optimization/objective.py",
+          "tier": 2,
+          "gain": 0.33014,
+          "cost": 50,
+          "density": 0.006603,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.optimization.objective.ADCOObjectiveEvaluator.task_kind",
+          "symbol_type": "method",
+          "file": "src/graphlox/optimization/objective.py",
+          "tier": 2,
+          "gain": 0.32224,
+          "cost": 51,
+          "density": 0.006319,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.optimization.objective.ADCOObjectiveEvaluator.total_coverage",
+          "symbol_type": "method",
+          "file": "src/graphlox/optimization/objective.py",
+          "tier": 2,
+          "gain": 0.33483,
+          "cost": 54,
+          "density": 0.006201,
+          "is_target": false
+        },
+        {
+          "symbol": "src.graphlox.optimization.objective.import:from collections.abc import Mapping",
+          "symbol_type": "import",
+          "file": "src/graphlox/optimization/objective.py",
+          "tier": 2,
+          "gain": 0.22309,
+          "cost": 37,
+          "density": 0.00603,
+          "is_target": false
+        }
+      ]
+    },
+    {
+      "task_id": "billing_T1_discount_formula",
+      "repo_name": "billing_demo",
+      "budget": 500,
+      "working_budget": 480,
+      "target_symbol": "PercentageDiscount.apply",
+      "target_file": "billing/discounts.py",
+      "live_outcomes": {
+        "bm25_flat_pass": true,
+        "adco_fresh_pass": true,
+        "adco_two_zone_pass": false,
+        "naive_pass": true
+      },
+      "candidate_intelligence": {
+        "total_requirements": 20,
+        "total_candidates": 27,
+        "target_in_candidates": true,
+        "target_candidate_rank": 3,
+        "target_is_seed": true,
+        "target_lexical_rel": 0.8421,
+        "target_ppr_dep": 0.3295,
+        "target_req_matches": 11,
+        "top_5_seeds_by_u_t3": [
+          [
+            "billing.discounts.PercentageDiscount",
+            "class",
+            0.91072,
+            0.8214,
+            1.0,
+            false
+          ],
+          [
+            "billing.currency.round_cents",
+            "function",
+            0.65434,
+            0.6176,
+            0.6911,
+            false
+          ],
+          [
+            "billing.discounts.PercentageDiscount.apply",
+            "method",
+            0.58582,
+            0.8421,
+            0.3295,
+            true
+          ],
+          [
+            "billing.discounts.DiscountPolicy",
+            "class",
+            0.57817,
+            0.6586,
+            0.4978,
+            false
+          ],
+          [
+            "billing.discounts.DiscountPolicy.apply",
+            "method",
+            0.55726,
+            0.7692,
+            0.3453,
+            false
+          ]
+        ]
+      },
+      "selected_target_tier": {
+        "adco_v1_1": 3,
+        "bm25_flat": 3,
+        "adco_selected_tier3_symbols": [
+          "billing.discounts.PercentageDiscount.apply",
+          "billing.discounts.DiscountPolicy.apply",
+          "billing"
+        ],
+        "adco_tier_counts": {
+          "T1": 0,
+          "T2": 5,
+          "T3": 3
+        },
+        "bm25_tier_counts": {
+          "T1": 0,
+          "T2": 0,
+          "T3": 8
+        }
+      },
+      "target_economics": {
+        "t1_tokens": 35,
+        "t2_tokens": 38,
+        "t3_standalone_tokens": 44,
+        "t3_full_bundle_tokens": 189,
+        "mandatory_dep_overhead_tokens": 145,
+        "t2_to_t3_bundle_delta_tokens": 151,
+        "mandatory_dep_count": 2,
+        "mandatory_deps": [
+          {
+            "symbol_id": "sym_8058f0653c917d27",
+            "name": "billing.discounts.PercentageDiscount",
+            "symbol_type": "class",
+            "file": "billing/discounts.py",
+            "tier2_tokens": 52,
+            "in_candidates": true,
+            "node_util_t2": 0.5009
+          },
+          {
+            "symbol_id": "sym_efd187cf4d90aefa",
+            "name": "billing.currency.round_cents",
+            "symbol_type": "function",
+            "file": "billing/currency.py",
+            "tier2_tokens": 28,
+            "in_candidates": true,
+            "node_util_t2": 0.35988
+          }
+        ],
+        "degraded_bundle_feasible": true,
+        "degraded_bundle_degraded": false,
+        "degraded_bundle_tokens": 189,
+        "gain_t1": 0.25599,
+        "gain_t2": 0.70396,
+        "gain_t3_standalone": 1.27993,
+        "gain_t3_bundle": 2.20542,
+        "gain_t2_to_t3_bundle": 1.50146,
+        "density_t1": 0.007314,
+        "density_t2": 0.018525,
+        "density_t3_standalone": 0.029089,
+        "density_t3_bundle": 0.011669,
+        "density_t2_to_t3_bundle": 0.009943
+      },
+      "adco_optimizer_meta": {
+        "objective_value": 3.69702,
+        "selected_count": 8,
+        "omitted_dependency_count": 23,
+        "stopping_reason": "budget_exhausted"
+      },
+      "top_10_competing_ops_from_empty": [
+        {
+          "symbol": "billing.discounts.PercentageDiscount.apply",
+          "symbol_type": "method",
+          "file": "billing/discounts.py",
+          "tier": 2,
+          "gain": 0.70396,
+          "cost": 38,
+          "density": 0.018525,
+          "is_target": true
+        },
+        {
+          "symbol": "billing.currency.round_cents",
+          "symbol_type": "function",
+          "file": "billing/currency.py",
+          "tier": 2,
+          "gain": 0.44724,
+          "cost": 28,
+          "density": 0.015973,
+          "is_target": false
+        },
+        {
+          "symbol": "billing.discounts.import:from billing.currency import round_cents",
+          "symbol_type": "import",
+          "file": "billing/discounts.py",
+          "tier": 2,
+          "gain": 0.4633,
+          "cost": 30,
+          "density": 0.015443,
+          "is_target": false
+        },
+        {
+          "symbol": "billing.discounts.DiscountPolicy.apply",
+          "symbol_type": "method",
+          "file": "billing/discounts.py",
+          "tier": 2,
+          "gain": 0.5362,
+          "cost": 35,
+          "density": 0.01532,
+          "is_target": false
+        },
+        {
+          "symbol": "billing.discounts.PercentageDiscount",
+          "symbol_type": "class",
+          "file": "billing/discounts.py",
+          "tier": 2,
+          "gain": 0.78884,
+          "cost": 52,
+          "density": 0.01517,
+          "is_target": false
+        },
+        {
+          "symbol": "billing.discounts",
+          "symbol_type": "module",
+          "file": "billing/discounts.py",
+          "tier": 2,
+          "gain": 0.47497,
+          "cost": 32,
+          "density": 0.014843,
+          "is_target": false
+        },
+        {
+          "symbol": "billing.discounts.DiscountPolicy",
+          "symbol_type": "class",
+          "file": "billing/discounts.py",
+          "tier": 2,
+          "gain": 0.48299,
+          "cost": 34,
+          "density": 0.014206,
+          "is_target": false
+        },
+        {
+          "symbol": "billing.discounts.PercentageDiscount.__init__",
+          "symbol_type": "method",
+          "file": "billing/discounts.py",
+          "tier": 2,
+          "gain": 0.53094,
+          "cost": 41,
+          "density": 0.01295,
+          "is_target": false
+        },
+        {
+          "symbol": "billing.discounts.PercentageDiscount.apply",
+          "symbol_type": "method",
+          "file": "billing/discounts.py",
+          "tier": 3,
+          "gain": 2.20542,
+          "cost": 189,
+          "density": 0.011669,
+          "bundle_size": 3,
+          "is_target": true
+        },
+        {
+          "symbol": "billing.discounts.import:from billing.currency import round_cents",
+          "symbol_type": "import",
+          "file": "billing/discounts.py",
+          "tier": 3,
+          "gain": 1.14263,
+          "cost": 102,
+          "density": 0.011202,
+          "bundle_size": 2,
+          "is_target": false
+        }
+      ]
+    },
+    {
+      "task_id": "taskflow_T1_backoff_ceiling",
+      "repo_name": "taskflow_repo",
+      "budget": 500,
+      "working_budget": 480,
+      "target_symbol": "ExponentialBackoffPolicy.compute_delay",
+      "target_file": "taskflow/retry.py",
+      "live_outcomes": {
+        "bm25_flat_pass": true,
+        "adco_fresh_pass": false,
+        "adco_two_zone_pass": false,
+        "naive_pass": false
+      },
+      "candidate_intelligence": {
+        "total_requirements": 18,
+        "total_candidates": 27,
+        "target_in_candidates": true,
+        "target_candidate_rank": 3,
+        "target_is_seed": true,
+        "target_lexical_rel": 0.8274,
+        "target_ppr_dep": 0.2078,
+        "target_req_matches": 8,
+        "top_5_seeds_by_u_t3": [
+          [
+            "taskflow.retry.ExponentialBackoffPolicy",
+            "class",
+            0.92234,
+            0.8447,
+            1.0,
+            false
+          ],
+          [
+            "taskflow.retry.RetryPolicy",
+            "class",
+            0.69299,
+            0.6678,
+            0.7182,
+            false
+          ],
+          [
+            "taskflow.retry.ExponentialBackoffPolicy.compute_delay",
+            "method",
+            0.51764,
+            0.8274,
+            0.2078,
+            true
+          ],
+          [
+            "taskflow.retry.RetryPolicy.compute_delay",
+            "method",
+            0.46631,
+            0.7002,
+            0.2325,
+            false
+          ],
+          [
+            "taskflow.retry.ExponentialBackoffPolicy.__init__",
+            "method",
+            0.46066,
+            0.729,
+            0.1923,
+            false
+          ]
+        ]
+      },
+      "selected_target_tier": {
+        "adco_v1_1": 3,
+        "bm25_flat": 3,
+        "adco_selected_tier3_symbols": [
+          "taskflow",
+          "taskflow.retry.ExponentialBackoffPolicy.compute_delay",
+          "taskflow.retry.ExponentialBackoffPolicy.__init__"
+        ],
+        "adco_tier_counts": {
+          "T1": 0,
+          "T2": 3,
+          "T3": 3
+        },
+        "bm25_tier_counts": {
+          "T1": 0,
+          "T2": 0,
+          "T3": 4
+        }
+      },
+      "target_economics": {
+        "t1_tokens": 40,
+        "t2_tokens": 46,
+        "t3_standalone_tokens": 62,
+        "t3_full_bundle_tokens": 179,
+        "mandatory_dep_overhead_tokens": 117,
+        "t2_to_t3_bundle_delta_tokens": 133,
+        "mandatory_dep_count": 1,
+        "mandatory_deps": [
+          {
+            "symbol_id": "sym_41877b9baf726e2d",
+            "name": "taskflow.retry.ExponentialBackoffPolicy",
+            "symbol_type": "class",
+            "file": "taskflow/retry.py",
+            "tier2_tokens": 83,
+            "in_candidates": true,
+            "node_util_t2": 0.50729
+          }
+        ],
+        "degraded_bundle_feasible": true,
+        "degraded_bundle_degraded": false,
+        "degraded_bundle_tokens": 179,
+        "gain_t1": 0.25924,
+        "gain_t2": 0.71291,
+        "gain_t3_standalone": 1.29621,
+        "gain_t3_bundle": 1.80349,
+        "gain_t2_to_t3_bundle": 1.09058,
+        "density_t1": 0.006481,
+        "density_t2": 0.015498,
+        "density_t3_standalone": 0.020907,
+        "density_t3_bundle": 0.010075,
+        "density_t2_to_t3_bundle": 0.0082
+      },
+      "adco_optimizer_meta": {
+        "objective_value": 2.97251,
+        "selected_count": 6,
+        "omitted_dependency_count": 33,
+        "stopping_reason": "budget_exhausted"
+      },
+      "top_10_competing_ops_from_empty": [
+        {
+          "symbol": "taskflow.retry.ExponentialBackoffPolicy.compute_delay",
+          "symbol_type": "method",
+          "file": "taskflow/retry.py",
+          "tier": 2,
+          "gain": 0.71291,
+          "cost": 46,
+          "density": 0.015498,
+          "is_target": true
+        },
+        {
+          "symbol": "taskflow.retry.RetryPolicy.compute_delay",
+          "symbol_type": "method",
+          "file": "taskflow/retry.py",
+          "tier": 2,
+          "gain": 0.55504,
+          "cost": 38,
+          "density": 0.014606,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.retry",
+          "symbol_type": "module",
+          "file": "taskflow/retry.py",
+          "tier": 2,
+          "gain": 0.45515,
+          "cost": 36,
+          "density": 0.012643,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.retry.RetryPolicy",
+          "symbol_type": "class",
+          "file": "taskflow/retry.py",
+          "tier": 2,
+          "gain": 0.58936,
+          "cost": 55,
+          "density": 0.010716,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.retry.RetryPolicy.compute_delay",
+          "symbol_type": "method",
+          "file": "taskflow/retry.py",
+          "tier": 3,
+          "gain": 1.39031,
+          "cost": 136,
+          "density": 0.010223,
+          "bundle_size": 2,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.retry.ExponentialBackoffPolicy.compute_delay",
+          "symbol_type": "method",
+          "file": "taskflow/retry.py",
+          "tier": 3,
+          "gain": 1.80349,
+          "cost": 179,
+          "density": 0.010075,
+          "bundle_size": 2,
+          "is_target": true
+        },
+        {
+          "symbol": "taskflow.retry.RetryPolicy.__init__",
+          "symbol_type": "method",
+          "file": "taskflow/retry.py",
+          "tier": 2,
+          "gain": 0.43221,
+          "cost": 43,
+          "density": 0.010051,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.retry.ExponentialBackoffPolicy",
+          "symbol_type": "class",
+          "file": "taskflow/retry.py",
+          "tier": 2,
+          "gain": 0.78622,
+          "cost": 83,
+          "density": 0.009472,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.retry",
+          "symbol_type": "module",
+          "file": "taskflow/retry.py",
+          "tier": 1,
+          "gain": 0.16551,
+          "cost": 19,
+          "density": 0.008711,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.retry.RetryPolicy",
+          "symbol_type": "class",
+          "file": "taskflow/retry.py",
+          "tier": 3,
+          "gain": 1.31457,
+          "cost": 156,
+          "density": 0.008427,
+          "bundle_size": 2,
+          "is_target": false
+        }
+      ]
+    },
+    {
+      "task_id": "taskflow_T2_retry_attempts",
+      "repo_name": "taskflow_repo",
+      "budget": 600,
+      "working_budget": 576,
+      "target_symbol": "WorkflowRunner.run_task_with_retry",
+      "target_file": "taskflow/runner.py",
+      "live_outcomes": {
+        "bm25_flat_pass": true,
+        "adco_fresh_pass": false,
+        "adco_two_zone_pass": false,
+        "naive_pass": false
+      },
+      "candidate_intelligence": {
+        "total_requirements": 25,
+        "total_candidates": 47,
+        "target_in_candidates": true,
+        "target_candidate_rank": 3,
+        "target_is_seed": true,
+        "target_lexical_rel": 0.8314,
+        "target_ppr_dep": 0.6036,
+        "target_req_matches": 8,
+        "top_5_seeds_by_u_t3": [
+          [
+            "taskflow.runner.WorkflowRunner",
+            "class",
+            0.81951,
+            0.779,
+            0.86,
+            false
+          ],
+          [
+            "taskflow.runner",
+            "module",
+            0.72052,
+            0.441,
+            1.0,
+            false
+          ],
+          [
+            "taskflow.runner.WorkflowRunner.run_task_with_retry",
+            "method",
+            0.71754,
+            0.8314,
+            0.6036,
+            true
+          ],
+          [
+            "taskflow.runner.WorkflowRunner.__init__",
+            "method",
+            0.49676,
+            0.6781,
+            0.3155,
+            false
+          ],
+          [
+            "taskflow.runner.WorkflowRunner.execute_workflow",
+            "method",
+            0.39462,
+            0.4965,
+            0.2927,
+            false
+          ]
+        ]
+      },
+      "selected_target_tier": {
+        "adco_v1_1": 2,
+        "bm25_flat": 3,
+        "adco_selected_tier3_symbols": [
+          "taskflow.runner.import:from taskflow.retry import ExponentialBackoffPolicy, RetryPolicy",
+          "taskflow.runner.import:from taskflow.errors import RetryExhaustedError",
+          "taskflow.runner.import:from taskflow.ledger import ExecutionLedger, RunRecord"
+        ],
+        "adco_tier_counts": {
+          "T1": 0,
+          "T2": 8,
+          "T3": 3
+        },
+        "bm25_tier_counts": {
+          "T1": 0,
+          "T2": 0,
+          "T3": 8
+        }
+      },
+      "target_economics": {
+        "t1_tokens": 50,
+        "t2_tokens": 50,
+        "t3_standalone_tokens": 216,
+        "t3_full_bundle_tokens": 589,
+        "mandatory_dep_overhead_tokens": 373,
+        "t2_to_t3_bundle_delta_tokens": 539,
+        "mandatory_dep_count": 3,
+        "mandatory_deps": [
+          {
+            "symbol_id": "sym_20f5f346ddcd8a03",
+            "name": "taskflow.errors.RetryExhaustedError",
+            "symbol_type": "class",
+            "file": "taskflow/errors.py",
+            "tier2_tokens": 32,
+            "in_candidates": true,
+            "node_util_t2": 0.09981
+          },
+          {
+            "symbol_id": "sym_415d66946f6b1c47",
+            "name": "taskflow.ledger.RunRecord",
+            "symbol_type": "class",
+            "file": "taskflow/ledger.py",
+            "tier2_tokens": 59,
+            "in_candidates": true,
+            "node_util_t2": 0.26087
+          },
+          {
+            "symbol_id": "sym_b5c541189f0d882c",
+            "name": "taskflow.runner.WorkflowRunner",
+            "symbol_type": "class",
+            "file": "taskflow/runner.py",
+            "tier2_tokens": 131,
+            "in_candidates": true,
+            "node_util_t2": 0.45073
+          }
+        ],
+        "degraded_bundle_feasible": true,
+        "degraded_bundle_degraded": true,
+        "degraded_bundle_tokens": 567,
+        "gain_t1": 0.25251,
+        "gain_t2": 0.6944,
+        "gain_t3_standalone": 1.26254,
+        "gain_t3_bundle": 2.07396,
+        "gain_t2_to_t3_bundle": 1.37956,
+        "density_t1": 0.00505,
+        "density_t2": 0.013888,
+        "density_t3_standalone": 0.005845,
+        "density_t3_bundle": 0.003521,
+        "density_t2_to_t3_bundle": 0.002559
+      },
+      "adco_optimizer_meta": {
+        "objective_value": 3.60355,
+        "selected_count": 11,
+        "omitted_dependency_count": 52,
+        "stopping_reason": "budget_exhausted"
+      },
+      "top_10_competing_ops_from_empty": [
+        {
+          "symbol": "taskflow.runner",
+          "symbol_type": "module",
+          "file": "taskflow/runner.py",
+          "tier": 2,
+          "gain": 0.54479,
+          "cost": 26,
+          "density": 0.020953,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.runner.WorkflowRunner.run_task_with_retry",
+          "symbol_type": "method",
+          "file": "taskflow/runner.py",
+          "tier": 2,
+          "gain": 0.6944,
+          "cost": 50,
+          "density": 0.013888,
+          "is_target": true
+        },
+        {
+          "symbol": "taskflow.ledger.RunRecord.attempt",
+          "symbol_type": "attribute",
+          "file": "taskflow/ledger.py",
+          "tier": 2,
+          "gain": 0.26329,
+          "cost": 23,
+          "density": 0.011448,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.runner.import:from taskflow.retry import ExponentialBackoffPolicy, RetryPolicy",
+          "symbol_type": "import",
+          "file": "taskflow/runner.py",
+          "tier": 3,
+          "gain": 1.10279,
+          "cost": 104,
+          "density": 0.010604,
+          "bundle_size": 2,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.runner",
+          "symbol_type": "module",
+          "file": "taskflow/runner.py",
+          "tier": 1,
+          "gain": 0.1981,
+          "cost": 19,
+          "density": 0.010427,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.runner.WorkflowRunner.ledger",
+          "symbol_type": "method",
+          "file": "taskflow/runner.py",
+          "tier": 2,
+          "gain": 0.40163,
+          "cost": 39,
+          "density": 0.010298,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.runner.import:from taskflow.ledger import ExecutionLedger, RunRecord",
+          "symbol_type": "import",
+          "file": "taskflow/runner.py",
+          "tier": 3,
+          "gain": 1.01786,
+          "cost": 103,
+          "density": 0.009882,
+          "bundle_size": 2,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.runner.import:from taskflow.errors import RetryExhaustedError",
+          "symbol_type": "import",
+          "file": "taskflow/runner.py",
+          "tier": 3,
+          "gain": 0.96821,
+          "cost": 99,
+          "density": 0.00978,
+          "bundle_size": 2,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.runner.import:from collections.abc import Callable",
+          "symbol_type": "import",
+          "file": "taskflow/runner.py",
+          "tier": 3,
+          "gain": 0.87437,
+          "cost": 92,
+          "density": 0.009504,
+          "bundle_size": 2,
+          "is_target": false
+        },
+        {
+          "symbol": "taskflow.runner.import:from taskflow.dag import WorkflowDAG",
+          "symbol_type": "import",
+          "file": "taskflow/runner.py",
+          "tier": 3,
+          "gain": 0.91721,
+          "cost": 97,
+          "density": 0.009456,
+          "bundle_size": 2,
+          "is_target": false
+        }
+      ]
+    }
+  ]
+}

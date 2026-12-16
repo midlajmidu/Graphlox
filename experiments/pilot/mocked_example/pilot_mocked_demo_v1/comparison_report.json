@@ -1,0 +1,213 @@
+{
+  "aggregate": {
+    "arm_a_baseline": {
+      "initial_context_tokenizer_ids": [],
+      "tasks_attempted": 2,
+      "tasks_completed": 2,
+      "tasks_evaluated": 2,
+      "tasks_failed_or_incomplete": 0,
+      "tasks_passed": 2,
+      "tasks_with_cost": 1,
+      "tasks_with_input_usage": 2,
+      "total_agent_turns": 10,
+      "total_cost_usd": null,
+      "total_execution_seconds": 0.695,
+      "total_initial_graphlox_context_tokens": null,
+      "total_model_input_tokens": 11840,
+      "total_model_output_tokens": 409,
+      "total_tool_calls": 8
+    },
+    "arm_b_graphlox": {
+      "initial_context_tokenizer_ids": [
+        "tiktoken:0.14.0:cl100k_base"
+      ],
+      "tasks_attempted": 2,
+      "tasks_completed": 2,
+      "tasks_evaluated": 2,
+      "tasks_failed_or_incomplete": 0,
+      "tasks_passed": 2,
+      "tasks_with_cost": 1,
+      "tasks_with_input_usage": 2,
+      "total_agent_turns": 7,
+      "total_cost_usd": null,
+      "total_execution_seconds": 0.756,
+      "total_initial_graphlox_context_tokens": 1291,
+      "total_model_input_tokens": 7150,
+      "total_model_output_tokens": 270,
+      "total_tool_calls": 5
+    },
+    "input_tokens_pct_change_b_vs_a": -39.61
+  },
+  "experiment_id": "pilot_mocked_demo_v1",
+  "scope_notice": "Development pilot comparison only — NOT the formal Phase 4 held-out evaluation. Small-sample pilot results must not be interpreted as scientific proof.",
+  "task_count": 2,
+  "tasks": [
+    {
+      "arm_a_baseline": {
+        "additional_files_accessed": [
+          "billing/pricing.py"
+        ],
+        "agent_turns": 5,
+        "attempt_id": "pilot_mocked_demo_v1__mock_task_01_discount_sign__arm_a_baseline__att001",
+        "calls_total": 5,
+        "calls_with_cache_creation": 0,
+        "calls_with_cache_read": 0,
+        "changed_files": [
+          "billing/pricing.py"
+        ],
+        "commit_sha": "9cd09749171e40e66303c4f9860e4a703c672dce",
+        "execution_seconds": 0.365,
+        "final_patch_sha256": "14c53258c0b071de4a4952491e21a43a5fc835f5202122b4968adc69c30e6352",
+        "initial_context_files": [],
+        "initial_context_tokenizer_id": null,
+        "initial_graphlox_context_tokens": null,
+        "passed": true,
+        "reread_context_files": [],
+        "status": "COMPLETED",
+        "termination_reason": "final_response",
+        "test_exit_code": 0,
+        "tool_accessed_files": [
+          "billing/pricing.py"
+        ],
+        "total_cache_creation_tokens": null,
+        "total_cache_read_tokens": null,
+        "total_cost_usd": 0.0184,
+        "total_model_input_tokens": 5780,
+        "total_model_output_tokens": 200,
+        "total_tool_calls": 4
+      },
+      "arm_b_graphlox": {
+        "additional_files_accessed": [],
+        "agent_turns": 3,
+        "attempt_id": "pilot_mocked_demo_v1__mock_task_01_discount_sign__arm_b_graphlox__att001",
+        "calls_total": 3,
+        "calls_with_cache_creation": 0,
+        "calls_with_cache_read": 3,
+        "changed_files": [
+          "billing/pricing.py"
+        ],
+        "commit_sha": "9cd09749171e40e66303c4f9860e4a703c672dce",
+        "execution_seconds": 0.408,
+        "final_patch_sha256": "14c53258c0b071de4a4952491e21a43a5fc835f5202122b4968adc69c30e6352",
+        "initial_context_files": [
+          "billing/pricing.py",
+          "billing/rules.py"
+        ],
+        "initial_context_tokenizer_id": "tiktoken:0.14.0:cl100k_base",
+        "initial_graphlox_context_tokens": 253,
+        "passed": true,
+        "reread_context_files": [
+          "billing/pricing.py"
+        ],
+        "status": "COMPLETED",
+        "termination_reason": "final_response",
+        "test_exit_code": 0,
+        "tool_accessed_files": [
+          "billing/pricing.py"
+        ],
+        "total_cache_creation_tokens": null,
+        "total_cache_read_tokens": 1370,
+        "total_cost_usd": 0.0077,
+        "total_model_input_tokens": 2890,
+        "total_model_output_tokens": 118,
+        "total_tool_calls": 2
+      },
+      "paired_deltas": {
+        "cost_usd_delta_b_minus_a": -0.0107,
+        "input_tokens_delta_b_minus_a": -2890,
+        "input_tokens_pct_change": -50.0,
+        "output_tokens_delta_b_minus_a": -82
+      },
+      "task_id": "mock_task_01_discount_sign",
+      "task_title": "Fix apply_discount sign bug"
+    },
+    {
+      "arm_a_baseline": {
+        "additional_files_accessed": [
+          "billing/__init__.py",
+          "billing/pricing.py",
+          "tests/test_billing.py"
+        ],
+        "agent_turns": 5,
+        "attempt_id": "pilot_mocked_demo_v1__mock_task_02_tax_validation__arm_a_baseline__att001",
+        "calls_total": 5,
+        "calls_with_cache_creation": 0,
+        "calls_with_cache_read": 0,
+        "changed_files": [
+          "billing/pricing.py"
+        ],
+        "commit_sha": "9cd09749171e40e66303c4f9860e4a703c672dce",
+        "execution_seconds": 0.33,
+        "final_patch_sha256": "cc0efc70178aec2e54bc54310954ab000fd01e663ee66074b551eb767e3ee755",
+        "initial_context_files": [],
+        "initial_context_tokenizer_id": null,
+        "initial_graphlox_context_tokens": null,
+        "passed": true,
+        "reread_context_files": [],
+        "status": "COMPLETED",
+        "termination_reason": "final_response",
+        "test_exit_code": 0,
+        "tool_accessed_files": [
+          "billing/__init__.py",
+          "billing/pricing.py",
+          "tests/test_billing.py"
+        ],
+        "total_cache_creation_tokens": null,
+        "total_cache_read_tokens": null,
+        "total_cost_usd": null,
+        "total_model_input_tokens": 6060,
+        "total_model_output_tokens": 209,
+        "total_tool_calls": 4
+      },
+      "arm_b_graphlox": {
+        "additional_files_accessed": [],
+        "agent_turns": 4,
+        "attempt_id": "pilot_mocked_demo_v1__mock_task_02_tax_validation__arm_b_graphlox__att001",
+        "calls_total": 4,
+        "calls_with_cache_creation": 0,
+        "calls_with_cache_read": 3,
+        "changed_files": [
+          "billing/pricing.py"
+        ],
+        "commit_sha": "9cd09749171e40e66303c4f9860e4a703c672dce",
+        "execution_seconds": 0.348,
+        "final_patch_sha256": "cc0efc70178aec2e54bc54310954ab000fd01e663ee66074b551eb767e3ee755",
+        "initial_context_files": [
+          "billing/__init__.py",
+          "billing/pricing.py",
+          "billing/rules.py",
+          "tests/test_billing.py"
+        ],
+        "initial_context_tokenizer_id": "tiktoken:0.14.0:cl100k_base",
+        "initial_graphlox_context_tokens": 1038,
+        "passed": true,
+        "reread_context_files": [
+          "billing/pricing.py",
+          "tests/test_billing.py"
+        ],
+        "status": "COMPLETED",
+        "termination_reason": "final_response",
+        "test_exit_code": 0,
+        "tool_accessed_files": [
+          "billing/pricing.py",
+          "tests/test_billing.py"
+        ],
+        "total_cache_creation_tokens": null,
+        "total_cache_read_tokens": null,
+        "total_cost_usd": null,
+        "total_model_input_tokens": 4260,
+        "total_model_output_tokens": 152,
+        "total_tool_calls": 3
+      },
+      "paired_deltas": {
+        "cost_usd_delta_b_minus_a": null,
+        "input_tokens_delta_b_minus_a": -1800,
+        "input_tokens_pct_change": -29.7,
+        "output_tokens_delta_b_minus_a": -57
+      },
+      "task_id": "mock_task_02_tax_validation",
+      "task_title": "Validate negative tax_rate in compute_tax"
+    }
+  ],
+  "total_records_persisted": 4
+}
